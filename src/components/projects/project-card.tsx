@@ -1,0 +1,80 @@
+import Link from "next/link";
+import { ArrowRight, ExternalLink } from "lucide-react";
+import { GitHubIcon } from "@/components/ui/brand-icons";
+import type { Project } from "@/types";
+import { Button } from "@/components/ui/button";
+import { SkillTags } from "@/components/ui/skill-tags";
+import { Badge } from "@/components/ui/badge";
+
+interface ProjectCardProps {
+  project: Project;
+}
+
+export function ProjectCard({ project }: ProjectCardProps) {
+  return (
+    <article className="flex h-full flex-col rounded-lg border border-border p-5">
+      <div className="mb-3 flex items-center gap-2">
+        <Badge variant="outline" className="font-normal">
+          {project.categoryLabel}
+        </Badge>
+        {project.category === "building" && (
+          <Badge variant="secondary" className="font-normal">
+            In progress
+          </Badge>
+        )}
+      </div>
+      <h3 className="text-base font-medium text-foreground">{project.title}</h3>
+      <p className="mt-2 line-clamp-3 flex-1 text-[15px] leading-6 text-muted-foreground">
+        {project.description}
+      </p>
+      <div className="mt-4">
+        <SkillTags skills={project.tags} />
+      </div>
+      <div className="mt-4 flex flex-wrap gap-2">
+        {project.liveUrl && (
+          <Button
+            nativeButton={false}
+            render={
+              <a
+                href={project.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              />
+            }
+            variant="outline"
+            size="sm"
+          >
+            <ExternalLink data-icon="inline-start" />
+            Live
+          </Button>
+        )}
+        {project.githubUrl && (
+          <Button
+            nativeButton={false}
+            render={
+              <a
+                href={project.githubUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              />
+            }
+            variant="outline"
+            size="sm"
+          >
+            <GitHubIcon data-icon="inline-start" />
+            GitHub
+          </Button>
+        )}
+        <Button
+          nativeButton={false}
+          render={<Link href={`/projects/${project.slug}`} />}
+          variant="ghost"
+          size="sm"
+        >
+          Details
+          <ArrowRight data-icon="inline-end" />
+        </Button>
+      </div>
+    </article>
+  );
+}
