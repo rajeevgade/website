@@ -29,8 +29,12 @@ export interface SkillGroup {
 export interface ExperienceItem {
   title: string;
   company: string;
+  location: string;
   period: string;
+  summary: string;
   highlights: string[];
+  current?: boolean;
+  compact?: boolean;
 }
 
 export interface WhatIDoCard {

@@ -9,7 +9,7 @@ export function Skills() {
     <Section id="skills" className="border-t border-border">
       <SectionHeading
         title="Skills"
-        subtitle="Technologies and practices I use regularly in production work."
+        subtitle="Full-stack, mobile, backend, cloud, and AI-assisted engineering across production systems."
       />
       <div className="grid gap-4 sm:grid-cols-2">
         {skillGroups.map((group) => (

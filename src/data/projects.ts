@@ -4,13 +4,13 @@ export const whatIDoCards: WhatIDoCard[] = [
   {
     title: "Full-Stack Engineering",
     description:
-      "React and TypeScript frontends, Node.js APIs, data integration, and the release path to get features into production.",
+      "Customer-facing applications and internal platforms — React/TypeScript frontends, Node.js APIs, integrations, and production releases.",
     icon: "layers",
   },
   {
     title: "Mobile Development",
     description:
-      "React Native apps integrated with the same backend services and auth flows as our web product.",
+      "React Native mobile apps integrated with backend services, auth flows, and shared API layers across web and mobile.",
     icon: "smartphone",
   },
   {
@@ -28,7 +28,7 @@ export const whatIDoCards: WhatIDoCard[] = [
   {
     title: "Technical Leadership",
     description:
-      "Leading 2–4 engineers: scoping, code review, mentoring, and coordinating with QA and support on releases.",
+      "Technical leadership on feature delivery: scoping, code review, mentoring, and coordinating with QA and support.",
     icon: "users",
   },
 ];
@@ -358,7 +358,7 @@ export const projects: Project[] = [
       {
         title: "Outcome",
         content:
-          "Live site the clinic uses as its patient-facing web presence. Staff report patients reference the site when calling to ask about services. The project is simpler than healthcare product work, but the same principles apply: clarity, trust, and making the mobile experience work.",
+          "Live site the clinic uses as its patient-facing web presence. Staff report patients reference the site when calling to ask about services. Same principles as larger platform work: clarity, trust, and a mobile experience that actually works.",
       },
     ],
   },

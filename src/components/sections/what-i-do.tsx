@@ -23,7 +23,7 @@ export function WhatIDo() {
     <Section>
       <SectionHeading
         title="What I Do"
-        subtitle="Where I spend most of my engineering time."
+        subtitle="Full-stack systems, mobile apps, cloud infrastructure, integrations, and technical leadership."
       />
       <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {whatIDoCards.map((card) => {

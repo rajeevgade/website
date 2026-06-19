@@ -4,13 +4,82 @@ export const experience: ExperienceItem[] = [
   {
     title: "Lead Software Engineer",
     company: "Swing Therapeutics",
-    period: "Present",
+    location: "San Francisco, California",
+    period: "Mar 2022 – Present",
+    current: true,
+    summary:
+      "Technical leadership across patient-facing mobile apps, internal healthcare web platforms, backend APIs, cloud/serverless infrastructure, and clinician-facing tools.",
     highlights: [
-      "Own full-stack delivery for clinician-facing features in a regulated healthcare product",
-      "Lead a team of 2–4 engineers: planning, code review, unblocking, and release coordination",
-      "Build React and React Native surfaces integrated with REST APIs and clinical data services",
-      "Maintain AWS serverless infrastructure (Lambda, API Gateway) via Serverless Framework IaC",
-      "Partner with product, design, QA, and support on workflow correctness, edge cases, and production issues",
+      "Lead development of React Native mobile apps and React/TypeScript web platforms for healthcare workflows",
+      "Own REST APIs and serverless services on AWS (Node.js, NestJS, Serverless Framework) with CI/CD through GitHub Actions, CircleCI, and EAS Build",
+      "Integrate Auth0, OAuth 2.0, EHR platforms, and HIPAA-compliant third-party systems into production",
+      "Mentor engineers, review code, coordinate with QA/support, and define architecture patterns for the team",
+    ],
+  },
+  {
+    title: "Senior Software Engineer",
+    company: "Charter Communications",
+    location: "Centennial, Colorado",
+    period: "Aug 2021 – Mar 2022",
+    summary:
+      "Full-stack work on enterprise web applications — UIs, backend components, identity integrations, and release workflows.",
+    highlights: [
+      "Built Vue and React interfaces and Node.js backend components integrated with third-party APIs",
+      "Implemented authentication flows using OIDC, SAML, and OAuth in production systems",
+      "Improved application performance, reliability, and deployment workflows with QA and operations",
+    ],
+  },
+  {
+    title: "Senior Full Stack Developer",
+    company: "Spirit Hub",
+    location: "Chicago, Illinois",
+    period: "Sep 2020 – Jul 2021",
+    summary:
+      "End-to-end ownership on business and customer-facing e-commerce applications across the full stack.",
+    highlights: [
+      "Built React SPAs, REST APIs, database schemas, job queues, and third-party integrations",
+      "Implemented video-on-demand infrastructure on AWS with Node.js",
+      "Supported deployments, monitoring, testing, and code reviews across the platform",
+    ],
+  },
+  {
+    title: "Digital Media Programmer / Full Stack Developer",
+    company: "American Technical Publishers, Inc.",
+    location: "Chicago, Illinois",
+    period: "Jun 2016 – Sep 2020",
+    compact: true,
+    summary:
+      "Learning platforms, desktop apps, 3D/360 product tools, and LMS integrations for educational publishing.",
+    highlights: [
+      "Built LMS and web applications with Laravel, Vue, React, Nuxt, PHP, and MySQL; developed Electron desktop apps",
+      "Created 3D model and 360° product libraries with Three.js; built Moodle/Blackboard plugins and SCORM tools",
+      "Modernized legacy systems via caching, stored procedures, and framework migrations; implemented SSO/OAuth APIs",
+    ],
+  },
+  {
+    title: "Engineer – MAS / Web Developer",
+    company: "Netxcell Private Limited",
+    location: "Hyderabad, India",
+    period: "Aug 2013 – 2014",
+    compact: true,
+    summary:
+      "PHP/MySQL web applications and operational backend workflows.",
+    highlights: [
+      "Developed web applications with PHP and MySQL; automated ETL file processing with shell scripts",
+      "Monitored application logs and responded to production issues for business operations",
+    ],
+  },
+  {
+    title: "Web Developer",
+    company: "Focus I Group Private Limited",
+    location: "Hyderabad, India",
+    period: "Aug 2012 – 2013",
+    compact: true,
+    summary:
+      "Websites, e-commerce applications, and backend integrations for client delivery.",
+    highlights: [
+      "Built PHP/MySQL applications with CodeIgniter and responsive frontends using JavaScript, jQuery, and Bootstrap",
+      "Developed e-commerce sites on WordPress, Joomla, and OpenCart with PayPal and payment API integrations",
     ],
   },
 ];

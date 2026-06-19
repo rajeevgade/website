@@ -2,9 +2,9 @@ export const siteConfig = {
   name: "Rajeev Gade",
   title: "Lead Software Engineer",
   subtitle:
-    "Full-stack web, mobile, cloud/serverless, and AI-assisted engineering",
+    "Full-Stack | Mobile | Cloud/Serverless | AI-Assisted Engineering",
   intro:
-    "I build and ship production software — clinician-facing healthcare tools, API integrations, serverless backends, and the frontend and mobile surfaces that tie them together.",
+    "I build and lead production software across web, mobile, backend, and cloud systems — with experience across healthcare, e-commerce, education, business platforms, integrations, and AI-assisted engineering workflows.",
   email: "rajeevgade@gmail.com",
   github: "https://github.com/rajeevgade",
   linkedin: "https://linkedin.com/in/rajeevgade",
@@ -12,7 +12,7 @@ export const siteConfig = {
   url: "https://rajeevgade.com",
   ogImage: "/og-image.png",
   description:
-    "Lead Software Engineer with 10+ years shipping production web and mobile software, healthcare tools, API integrations, and AWS serverless infrastructure.",
+    "Lead Software Engineer with broad full-stack, mobile, backend, cloud/serverless, integration, and AI-assisted engineering experience across multiple domains.",
 };
 
 export const navLinks = [
