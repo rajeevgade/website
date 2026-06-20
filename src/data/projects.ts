@@ -35,149 +35,75 @@ export const whatIDoCards: WhatIDoCard[] = [
 
 export const projects: Project[] = [
   {
-    slug: "swingodon-clinician-dashboard",
-    title: "Swingodon — Clinician Dashboard",
+    slug: "professional-healthcare-platform-work",
+    title: "Professional Healthcare Platform Work",
+    subtitle: "Swing Therapeutics | Full-Stack, Mobile, Cloud, Internal Tools",
     category: "professional",
     categoryLabel: "Professional Work",
     description:
-      "Owned frontend development for a clinician dashboard at Swing Therapeutics — patient context views, workflow panels, and API integrations used in daily clinical operations.",
+      "Led engineering work across production mobile applications, internal web platforms, backend APIs, cloud/serverless services, and data workflows in a healthcare technology environment. Focused on improving developer experience, release reliability, operational tooling, and system maintainability while collaborating with product, QA, support, and internal stakeholders.",
     tags: [
-      "Healthcare",
+      "React Native",
       "React",
       "TypeScript",
-      "REST APIs",
-      "Clinical Workflows",
-      "Dashboard UX",
-    ],
-    sections: [
-      {
-        title: "Overview",
-        content:
-          "Swingodon is the clinician-facing dashboard inside Swing Therapeutics' product. Clinicians use it to review patient-related information and move through clinical workflows. I owned the frontend for the dashboard panels — not the full platform, but the surfaces clinicians interact with most.",
-      },
-      {
-        title: "Problem",
-        content: [
-          "Clinicians were pulling patient context from scattered views, adding steps to routine workflows.",
-          "In healthcare UI, ambiguous loading states and silent API failures create real operational risk — clinicians need to know whether data is current, loading, or unavailable.",
-          "New dashboard work had to fit existing product patterns and integrate with backend APIs already serving clinical data.",
-        ],
-      },
-      {
-        title: "My Role",
-        content: [
-          "Owned frontend development for dashboard panels: component structure, data fetching, and clinician-facing UX.",
-          "Integrated REST APIs for patient and workflow data; coordinated contract questions with backend engineers when responses didn't match UI needs.",
-          "Reviewed PRs from other frontend engineers and set patterns for loading, error, and empty states across dashboard features.",
-          "Worked with QA on regression paths for clinical workflows and with support on production issues tied to dashboard behavior.",
-        ],
-      },
-      {
-        title: "Tech Stack",
-        content: [
-          "React and TypeScript in an existing healthcare product codebase",
-          "REST API integration with async data fetching and explicit UI states",
-          "Shared component patterns for tables, detail panels, and workflow actions",
-          "Feature delivery through our standard PR review, QA, and release process",
-        ],
-      },
-      {
-        title: "What I Built",
-        content: [
-          "Patient context panels consolidating information clinicians previously accessed across multiple views",
-          "Workflow management interfaces with clear state for in-progress, completed, and blocked actions",
-          "Consistent loading, error, and empty-state handling so API failures are visible rather than silent",
-          "Reusable data-display components tuned for clinical readability — dense information without visual noise",
-        ],
-      },
-      {
-        title: "Technical Challenges",
-        content: [
-          "Mapping irregular API response shapes to UI models without pushing complexity into every component",
-          "Keeping async UI predictable when multiple endpoints load in parallel — avoiding layout shift and stale data flashes",
-          "Balancing information density with scanability; clinicians need detail fast, not decoration",
-          "Extending existing design patterns rather than introducing one-off solutions that would be hard for the team to maintain",
-        ],
-      },
-      {
-        title: "Impact",
-        content:
-          "Shipped dashboard features that clinicians use in regular workflow. Reduced the number of views needed to get patient context, and established frontend patterns for async data handling that other engineers adopted. Support tickets related to \"data not showing\" decreased after explicit error states went in — I don't have a precise metric, but QA and support both flagged it as an improvement.",
-      },
-    ],
-  },
-  {
-    slug: "serverless-infrastructure-iac",
-    title: "Serverless Infrastructure & IaC",
-    category: "professional",
-    categoryLabel: "Professional Work",
-    description:
-      "Owned AWS serverless infrastructure for application APIs — Serverless Framework IaC, environment management, CI/CD integration, and production support.",
-    tags: [
+      "Node.js",
+      "NestJS",
       "AWS",
-      "Serverless Framework",
-      "Infrastructure as Code",
+      "Serverless",
       "CI/CD",
-      "Lambda",
-      "API Gateway",
+      "APIs",
+      "Internal Tools",
+      "Data Workflows",
     ],
     sections: [
       {
         title: "Overview",
         content:
-          "Maintained the AWS serverless layer behind our application services: Lambda functions, API Gateway routes, environment configuration, and deployment workflows. This is cloud/serverless and Infrastructure as Code work — not Kubernetes or container orchestration.",
+          "At Swing Therapeutics, I led engineering work across a production healthcare technology platform — spanning mobile applications, internal web tools, backend services, and cloud infrastructure. This page stays high-level; detailed implementation stories are better suited for interviews.",
       },
       {
-        title: "Architecture",
+        title: "Scope of Work",
         content: [
-          "Lambda functions behind API Gateway for application and integration endpoints",
-          "Serverless Framework for IaC — service definitions, IAM roles, and environment-specific config in version control",
-          "Separate dev, staging, and production environments with isolated configuration and secrets",
-          "CI/CD pipeline deploying infrastructure changes alongside application code",
-          "CloudWatch logs as the primary tool for production debugging",
+          "Improved mobile development and release workflows for production applications",
+          "Built and maintained internal operational tools and web platforms",
+          "Modernized backend services and API layers supporting product features",
+          "Supported cloud-based data workflows and serverless infrastructure on AWS",
+          "Contributed to CI/CD pipelines, environment management, and deployment reliability",
         ],
       },
       {
-        title: "My Role",
+        title: "Technologies Used",
         content: [
-          "Owned Serverless Framework service definitions and kept them aligned with application needs",
-          "Managed environment configuration — stage variables, secrets, and deployment targets",
-          "Supported production incidents: log analysis, identifying failing handlers, coordinating fixes with application engineers",
-          "Reviewed infrastructure changes in PRs the same way as application code",
+          "React Native and React with TypeScript for mobile and web surfaces",
+          "Node.js and NestJS for backend APIs and service layers",
+          "AWS serverless services with Infrastructure as Code and CI/CD tooling",
+          "REST APIs, authentication integrations, and third-party service connections",
+          "Operational tooling for internal teams and engineering workflows",
         ],
       },
       {
-        title: "Tech Stack",
+        title: "Engineering Focus Areas",
         content: [
-          "AWS Lambda, API Gateway, IAM, CloudWatch",
-          "Serverless Framework for Infrastructure as Code",
-          "Node.js Lambda handlers",
-          "CI/CD integration for automated stage deployments",
-          "Environment and secrets management per stage",
+          "Developer experience — tooling and workflows that help the team ship with confidence",
+          "Release reliability — consistent build, test, and deployment practices across environments",
+          "System maintainability — code structure, review standards, and patterns that scale with the team",
+          "Operational tooling — internal tools that reduce manual work and improve visibility",
+          "Delivery speed — improving how quickly the team can move from implementation to production safely",
         ],
       },
       {
-        title: "Key Decisions",
+        title: "Collaboration",
         content: [
-          "Stayed on serverless rather than introducing Kubernetes — our traffic patterns and team size didn't justify the operational overhead of container orchestration",
-          "Kept all infrastructure in Serverless Framework YAML reviewed in PRs, not configured manually in the AWS console",
-          "Matched environment structure across stages so staging failures surfaced before production",
-          "Structured logging in handlers to make CloudWatch searches useful during incidents — request ID, stage, and error context in every failure path",
+          "Collaborated with product, QA, support, and internal stakeholders on priorities and delivery",
+          "Mentored engineers through code review, pairing, and technical guidance",
+          "Coordinated release planning and production issue response across engineering and support",
+          "Helped define engineering standards and architecture patterns adopted by the broader team",
         ],
       },
       {
-        title: "Reliability & Maintainability",
-        content: [
-          "Infrastructure changes deployed through the same pipeline as application code — no manual console edits for routine updates",
-          "Documented deployment steps and common failure modes so other engineers could run releases without a single point of failure",
-          "Regular review of IAM permissions and stale resources to keep the stack understandable as it grew",
-          "Post-incident follow-up on logging gaps — if debugging was slow, we added the log lines that would have helped",
-        ],
-      },
-      {
-        title: "Impact",
+        title: "What I Learned",
         content:
-          "Gave the team repeatable, reviewable deployments across environments. Manual configuration mistakes in releases dropped once IaC became the only path. Production debugging got faster as logging conventions improved — engineers could trace a failing request without needing me in every incident.",
+          "Working in a regulated healthcare environment reinforced that reliability, maintainability, and clear communication matter as much as feature delivery. Leading across mobile, web, backend, and infrastructure taught me how to balance short-term delivery with long-term system health — and how much delivery speed improves when operational tooling and release workflows are treated as first-class engineering work.",
       },
     ],
   },

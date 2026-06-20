@@ -59,6 +59,11 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
           <h1 className="text-2xl text-foreground sm:text-3xl">
             {project.title}
           </h1>
+          {project.subtitle && (
+            <p className="mt-1 text-sm text-muted-foreground">
+              {project.subtitle}
+            </p>
+          )}
           <p className="mt-3 text-[15px] leading-6 text-muted-foreground">
             {project.description}
           </p>

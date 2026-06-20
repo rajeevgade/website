@@ -12,6 +12,7 @@ export interface ProjectSection {
 export interface Project {
   slug: string;
   title: string;
+  subtitle?: string;
   category: ProjectCategory;
   categoryLabel: string;
   description: string;

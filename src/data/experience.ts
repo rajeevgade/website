@@ -8,12 +8,12 @@ export const experience: ExperienceItem[] = [
     period: "Mar 2022 – Present",
     current: true,
     summary:
-      "Technical leadership across patient-facing mobile apps, internal healthcare web platforms, backend APIs, cloud/serverless infrastructure, and clinician-facing tools.",
+      "Technical leadership across production mobile apps, internal web platforms, backend APIs, cloud/serverless infrastructure, and operational tooling.",
     highlights: [
-      "Lead development of React Native mobile apps and React/TypeScript web platforms for healthcare workflows",
-      "Own REST APIs and serverless services on AWS (Node.js, NestJS, Serverless Framework) with CI/CD through GitHub Actions, CircleCI, and EAS Build",
-      "Integrate Auth0, OAuth 2.0, EHR platforms, and HIPAA-compliant third-party systems into production",
-      "Mentor engineers, review code, coordinate with QA/support, and define architecture patterns for the team",
+      "Lead development of React Native mobile apps and React/TypeScript internal web platforms",
+      "Own REST APIs and serverless services on AWS (Node.js, NestJS) with CI/CD and Infrastructure as Code",
+      "Modernized backend services and supported cloud-based data workflows",
+      "Mentor engineers, review code, coordinate with QA/support, and improve maintainability and delivery speed",
     ],
   },
   {
