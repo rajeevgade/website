@@ -126,7 +126,8 @@ export const projects: Project[] = [
       "Python",
       "PostgreSQL",
     ],
-    // liveUrl and githubUrl intentionally omitted until production URLs are confirmed in this repo.
+    liveUrl: "https://recipe-pilot-ai.vercel.app/",
+    githubUrl: "https://github.com/rajeevgade/recipe-pilot-ai",
     mediaPlaceholders: [
       {
         id: "recipepilot-hero",
@@ -210,12 +211,11 @@ export const projects: Project[] = [
         title: "AI Workflow",
         variant: "workflow",
         content: [
-          "Analyze Request — LLM",
+          "Analyze Request — Python",
           "Generate Core Recipe — LLM",
           "Deterministic Validation — Python",
           "Enrich Recipe — LLM",
           "Compose Validated Response — Python",
-          "Persist Recipe — Python",
           "Validation failure path — blocks invalid recipes from persistence",
         ],
       },
@@ -245,7 +245,7 @@ export const projects: Project[] = [
         content: [
           "Average generation latency: TBD",
           "P95 generation latency: TBD",
-          "LLM calls per recipe: 3 (analyze, generate, enrich)",
+          "LLM calls per recipe: 2 (generate_recipe, enrich_recipe)",
           "Average tokens per recipe: TBD",
           "Estimated cost per recipe: TBD",
           "Generation success rate: TBD",
@@ -272,6 +272,7 @@ export const projects: Project[] = [
           "Persistence of validated recipes",
           "Frontend API loading, error, and success states",
           "Refreshable recipe result pages",
+          "API pytest suite with mocked LLM calls (no live OpenAI in CI)",
         ],
       },
       {
