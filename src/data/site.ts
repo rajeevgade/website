@@ -7,7 +7,7 @@ export const siteConfig = {
     "I build and lead production software across web, mobile, backend, and cloud systems — with experience across healthcare, e-commerce, education, business platforms, integrations, and AI-assisted engineering workflows.",
   email: "rajeevgade@gmail.com",
   github: "https://github.com/rajeevgade",
-  linkedin: "https://linkedin.com/in/rajeevgade",
+  linkedin: "https://www.linkedin.com/in/rajeev-gade",
   resumeUrl: "/resume.pdf",
   url: "https://rajeevgade.com",
   ogImage: "/og-image.png",
