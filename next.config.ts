@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         destination: "/projects/professional-healthcare-platform-work",
         permanent: true,
       },
+      {
+        source: "/projects/recipe-app",
+        destination: "/projects/recipepilot-ai",
+        permanent: true,
+      },
     ];
   },
 };

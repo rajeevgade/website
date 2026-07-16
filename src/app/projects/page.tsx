@@ -5,7 +5,7 @@ import { Container } from "@/components/ui/container";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Selected projects by Rajeev Gade — internal platforms, serverless infrastructure, client websites, open-source tools, and work in progress.",
+    "Selected projects by Rajeev Gade — AI engineering, full-stack platforms, client websites, open-source tools, and work in progress.",
 };
 
 export default function ProjectsPage() {

@@ -13,10 +13,13 @@ interface ProjectCardProps {
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
     <article className="flex h-full flex-col rounded-lg border border-border p-5">
-      <div className="mb-3 flex items-center gap-2">
+      <div className="mb-3 flex flex-wrap items-center gap-2">
         <Badge variant="outline" className="font-normal">
           {project.categoryLabel}
         </Badge>
+        {project.featured && (
+          <Badge className="font-normal">Featured</Badge>
+        )}
         {project.category === "building" && (
           <Badge variant="secondary" className="font-normal">
             In progress
@@ -42,13 +45,14 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 href={project.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`${project.title} live demo`}
               />
             }
             variant="outline"
             size="sm"
           >
             <ExternalLink data-icon="inline-start" />
-            Live
+            Live Demo
           </Button>
         )}
         {project.githubUrl && (
@@ -59,6 +63,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 href={project.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
+                aria-label={`${project.title} on GitHub`}
               />
             }
             variant="outline"
@@ -70,11 +75,16 @@ export function ProjectCard({ project }: ProjectCardProps) {
         )}
         <Button
           nativeButton={false}
-          render={<Link href={`/projects/${project.slug}`} />}
+          render={
+            <Link
+              href={`/projects/${project.slug}`}
+              aria-label={`${project.title} case study`}
+            />
+          }
           variant="ghost"
           size="sm"
         >
-          Details
+          Case Study
           <ArrowRight data-icon="inline-end" />
         </Button>
       </div>

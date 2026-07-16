@@ -108,6 +108,224 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "recipepilot-ai",
+    title: "RecipePilot AI",
+    subtitle: "Full-Stack AI Cooking Assistant",
+    category: "public",
+    categoryLabel: "AI Engineering",
+    featured: true,
+    description:
+      "A production-deployed AI cooking assistant built with Next.js, FastAPI, LangGraph, OpenAI, and PostgreSQL. It generates validated recipes, timelines, substitutions, shopping lists, safety guidance, and family-friendly adaptations while tracking latency, tokens, failures, and estimated cost.",
+    tags: [
+      "AI Engineering",
+      "LangGraph",
+      "OpenAI",
+      "Next.js",
+      "FastAPI",
+      "TypeScript",
+      "Python",
+      "PostgreSQL",
+    ],
+    // liveUrl and githubUrl intentionally omitted until production URLs are confirmed in this repo.
+    mediaPlaceholders: [
+      {
+        id: "recipepilot-hero",
+        label: "Product hero",
+        alt: "Placeholder for RecipePilot AI product hero screenshot",
+      },
+      {
+        id: "recipepilot-form",
+        label: "Constraint form",
+        alt: "Placeholder for RecipePilot AI ingredient and constraint form",
+      },
+      {
+        id: "recipepilot-result",
+        label: "Recipe result",
+        alt: "Placeholder for RecipePilot AI structured recipe result page",
+      },
+      {
+        id: "recipepilot-timeline",
+        label: "Cooking timeline",
+        alt: "Placeholder for RecipePilot AI cooking timeline view",
+      },
+      {
+        id: "recipepilot-architecture",
+        label: "Architecture diagram",
+        alt: "Placeholder for RecipePilot AI system architecture screenshot",
+      },
+      {
+        id: "recipepilot-observability",
+        label: "Observability",
+        alt: "Placeholder for RecipePilot AI agent-run observability view",
+      },
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "RecipePilot AI is a full-stack AI product that turns available ingredients, dietary preferences, allergies, cooking time, skill level, and family needs into a structured cooking plan — recipes, substitutions, timelines, shopping lists, nutrition and allergy notes, kid-friendly adjustments, storage guidance, and recovery tips. Users submit constraints through a Next.js interface; a FastAPI backend runs a LangGraph workflow, validates the result deterministically, persists it in PostgreSQL, and returns a refreshable recipe URL.",
+      },
+      {
+        title: "Problem",
+        content: [
+          "People often know what ingredients they have, but still struggle to turn them into a realistic meal.",
+          "Time limits, dietary preferences, allergies, cooking skill, and family needs make ad-hoc recipe search unreliable.",
+          "A single unstructured LLM prompt can produce incomplete steps, ignore exclusions, or invent unsafe guidance without a validation layer.",
+        ],
+      },
+      {
+        title: "Solution",
+        content:
+          "RecipePilot AI converts structured cooking constraints into a complete plan through a multi-step LangGraph workflow: analyze the request, generate a core recipe, run deterministic validation, enrich with substitutions and guidance, compose a validated response, and persist the result. Invalid recipes are blocked from persistence. Per-node observability tracks latency, tokens, model selection, failures, prompt versions, and estimated cost without blocking generation when telemetry fails.",
+      },
+      {
+        title: "Product Capabilities",
+        content: [
+          "Recipe overview with servings, timing, and skill-level fit",
+          "Structured ingredients and cooking steps",
+          "Ingredient substitutions",
+          "Cooking timeline",
+          "Shopping list",
+          "Nutrition and allergy notes",
+          "Kid-friendly adjustments",
+          "Storage and leftover recommendations",
+          "“What can go wrong” recovery guidance",
+          "Dedicated, refreshable recipe result URLs",
+        ],
+      },
+      {
+        title: "Architecture",
+        variant: "architecture",
+        content: [
+          "User → Next.js frontend (Vercel)",
+          "→ FastAPI API (Railway)",
+          "→ LangGraph recipe workflow",
+          "→ OpenAI structured generation",
+          "→ Deterministic validation",
+          "→ PostgreSQL on Neon (generated_recipes + agent_runs)",
+          "→ Refreshable recipe result page",
+        ],
+      },
+      {
+        title: "AI Workflow",
+        variant: "workflow",
+        content: [
+          "Analyze Request — LLM",
+          "Generate Core Recipe — LLM",
+          "Deterministic Validation — Python",
+          "Enrich Recipe — LLM",
+          "Compose Validated Response — Python",
+          "Persist Recipe — Python",
+          "Validation failure path — blocks invalid recipes from persistence",
+        ],
+      },
+      {
+        title: "Engineering Decisions",
+        content: [
+          "Why LangGraph: multi-step orchestration with explicit stages beats one unstructured prompt for reliability and observability",
+          "Why structured outputs: Pydantic schemas keep a predictable API contract between the workflow and the frontend",
+          "Why deterministic validation: servings, timing, exclusions, allergies, steps, and timeline references are checked in Python before persistence",
+          "Why PostgreSQL JSONB: nested recipe results store cleanly without over-normalizing every enrichment field",
+          "Why separate agent-run transactions: telemetry failures must not block recipe generation",
+          "Why task-specific model routing: different nodes can use different models based on latency, tokens, and estimated cost",
+        ],
+      },
+      {
+        title: "Observability",
+        content: [
+          "Each LLM node can record model, prompt version, latency, input/output/total tokens, estimated cost, and success or failure",
+          "agent_runs stores per-node telemetry independently from generated_recipes",
+          "Telemetry is isolated so observability issues do not fail the user-facing recipe path",
+          "Production metrics will be populated from agent_runs — no fabricated numbers are shown here",
+        ],
+      },
+      {
+        title: "Performance",
+        variant: "metrics",
+        content: [
+          "Average generation latency: TBD",
+          "P95 generation latency: TBD",
+          "LLM calls per recipe: 3 (analyze, generate, enrich)",
+          "Average tokens per recipe: TBD",
+          "Estimated cost per recipe: TBD",
+          "Generation success rate: TBD",
+          "Note: TBD values will be filled from production agent_runs data",
+        ],
+      },
+      {
+        title: "Challenges and Tradeoffs",
+        content: [
+          "Balancing output quality with latency across multi-step LLM calls",
+          "Handling structured-output failures without degrading the API contract",
+          "Enforcing allergy and exclusion rules deterministically after generation",
+          "Persisting nested recipe results in a queryable, maintainable shape",
+          "Isolating telemetry so observability never blocks core generation",
+          "Deploying and operating frontend, backend, database, and LLM services separately",
+        ],
+      },
+      {
+        title: "Testing",
+        content: [
+          "Schema validation for structured recipe and request contracts",
+          "LangGraph node behavior and workflow routing",
+          "Provider failure handling",
+          "Persistence of validated recipes",
+          "Frontend API loading, error, and success states",
+          "Refreshable recipe result pages",
+        ],
+      },
+      {
+        title: "Future Roadmap",
+        content: [
+          "Planned: curated cooking-knowledge RAG using pgvector",
+          "Planned: RAG evaluation suite",
+          "Planned: streaming workflow progress to the UI",
+          "Planned: user accounts and saved preferences",
+          "Planned: personal recipe uploads",
+          "Planned: pantry tracking",
+          "Planned: meal planning",
+        ],
+      },
+      {
+        title: "Skills Demonstrated",
+        content: [
+          "Full-stack architecture",
+          "AI workflow orchestration",
+          "LLM structured outputs",
+          "Model routing",
+          "Prompt engineering",
+          "API design",
+          "Database design",
+          "Observability",
+          "Cost optimization",
+          "Testing",
+          "Cloud deployment",
+        ],
+      },
+      {
+        title: "Screenshots",
+        variant: "media",
+        content: [
+          "recipepilot-hero — Product hero (placeholder)",
+          "recipepilot-form — Constraint form (placeholder)",
+          "recipepilot-result — Recipe result (placeholder)",
+          "recipepilot-timeline — Cooking timeline (placeholder)",
+          "recipepilot-architecture — Architecture diagram (placeholder)",
+          "recipepilot-observability — Observability (placeholder)",
+        ],
+      },
+      {
+        title: "Technology Stack",
+        content: [
+          "Frontend: Next.js, TypeScript, Tailwind CSS, TanStack Query, React Hook Form, Zod",
+          "Backend: Python, FastAPI, Pydantic, SQLAlchemy, Alembic",
+          "AI: LangGraph, OpenAI, structured LLM outputs, task-based model routing, deterministic validation",
+          "Data and infrastructure: PostgreSQL, JSONB, Neon, Railway, Vercel",
+        ],
+      },
+    ],
+  },
+  {
     slug: "vue-360-product-viewer",
     title: "Vue 360 Product Viewer",
     category: "public",
@@ -285,54 +503,6 @@ export const projects: Project[] = [
         title: "Outcome",
         content:
           "Live site the clinic uses as its patient-facing web presence. Staff report patients reference the site when calling to ask about services. Same principles as larger platform work: clarity, trust, and a mobile experience that actually works.",
-      },
-    ],
-  },
-  {
-    slug: "recipe-app",
-    title: "Recipe App",
-    category: "building",
-    categoryLabel: "Currently Building",
-    description:
-      "Personal full-stack project for saving recipes and planning meals. Core CRUD in progress; AI-assisted search planned for a later phase.",
-    tags: ["Next.js", "TypeScript", "Full-Stack", "Meal Planning", "In Progress"],
-    sections: [
-      {
-        title: "Vision",
-        content:
-          "A recipe app I actually want to use: save recipes from URLs or manual entry, tag and search them, plan a week of meals. AI-assisted search is a later addition — useful for discovery, but not the foundation.",
-      },
-      {
-        title: "Planned Features",
-        content: [
-          "Recipe CRUD with tags, categories, and full-text search across saved items",
-          "Weekly meal plan view pulling from the saved recipe library",
-          "URL import parsing recipe title, ingredients, and steps where possible",
-          "AI-assisted search and suggestions — scoped to later, after core data model is solid",
-        ],
-      },
-      {
-        title: "Tech Stack",
-        content: [
-          "Next.js and TypeScript — App Router, server actions for data mutations",
-          "PostgreSQL for recipe and meal plan data",
-          "Auth for personal account scoping",
-          "LLM API integration planned for search — not started yet",
-        ],
-      },
-      {
-        title: "Current Status",
-        content:
-          "Early build. Data models and basic recipe save/list are in progress. Deliberately holding off on AI features until the core save-search-plan loop works reliably.",
-      },
-      {
-        title: "Next Steps",
-        content: [
-          "Finish recipe CRUD and tagging",
-          "Add meal plan view with drag-to-assign from saved recipes",
-          "Prototype URL import with graceful fallback for unsupported sites",
-          "Evaluate AI search once the non-AI path is useful on its own",
-        ],
       },
     ],
   },

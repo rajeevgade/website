@@ -4,9 +4,18 @@ export type ProjectCategory =
   | "client"
   | "building";
 
+export type ProjectSectionVariant =
+  | "default"
+  | "architecture"
+  | "workflow"
+  | "metrics"
+  | "media";
+
 export interface ProjectSection {
   title: string;
   content: string | string[];
+  /** Optional rich rendering for case-study diagrams and metrics. */
+  variant?: ProjectSectionVariant;
 }
 
 export interface Project {
@@ -17,8 +26,11 @@ export interface Project {
   categoryLabel: string;
   description: string;
   tags: string[];
+  featured?: boolean;
   liveUrl?: string;
   githubUrl?: string;
+  /** Placeholder labels only — no image files referenced until assets exist. */
+  mediaPlaceholders?: { id: string; label: string; alt: string }[];
   sections: ProjectSection[];
 }
 
