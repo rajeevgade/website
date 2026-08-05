@@ -7,6 +7,8 @@ const labels: Record<AbstractVisual, string> = {
   etl: "Abstract diagram of a data and ETL pipeline",
   api: "Abstract diagram of a serverless integration platform",
   cms: "Abstract diagram of a CMS-to-mobile publishing pipeline",
+  iot: "Abstract diagram of an IoT monitoring and automation platform",
+  ecommerce: "Abstract diagram of a composable eCommerce page and merchandising platform",
 };
 
 function Node({
@@ -153,6 +155,46 @@ function CmsVisual() {
   );
 }
 
+function IotVisual() {
+  return (
+    <div
+      className="flex flex-wrap items-center justify-center gap-2"
+      aria-hidden="true"
+    >
+      <Node>IoT devices and environmental sensors</Node>
+      <Arrow />
+      <Node>Node-RED workflows</Node>
+      <Arrow />
+      <Node>AWS Lambda processing</Node>
+      <Arrow />
+      <Node>Vue.js operational dashboards</Node>
+    </div>
+  );
+}
+
+function EcommerceVisual() {
+  return (
+    <div className="flex flex-col items-center gap-3" aria-hidden="true">
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Node>Admin configuration</Node>
+        <Arrow />
+        <Node>Reusable page sections</Node>
+        <Arrow />
+        <Node>GraphQL API</Node>
+        <Arrow />
+        <Node>Customer-facing storefront</Node>
+      </div>
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Node>Product catalog</Node>
+        <Node>Orders</Node>
+        <Node>Payments</Node>
+        <Node>Merchandising</Node>
+        <Node>Cloud services</Node>
+      </div>
+    </div>
+  );
+}
+
 export function ProjectAbstractVisual({
   visual,
   className,
@@ -173,6 +215,8 @@ export function ProjectAbstractVisual({
       {visual === "api" && <ApiVisual />}
       {visual === "internal" && <InternalVisual />}
       {visual === "cms" && <CmsVisual />}
+      {visual === "iot" && <IotVisual />}
+      {visual === "ecommerce" && <EcommerceVisual />}
       <figcaption className="mt-4 text-center text-xs text-muted-foreground">
         Abstract architecture diagram — no product screenshots
       </figcaption>

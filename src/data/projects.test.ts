@@ -197,3 +197,166 @@ describe("Swing Therapeutics portfolio projects", () => {
     }
   });
 });
+
+describe("Charter Communications IoT project", () => {
+  const slug = "cloud-native-iot-platform";
+
+  it("renders the Charter IoT project card and route metadata", () => {
+    const project = getProjectBySlug(slug)!;
+    expect(project.title).toBe(
+      "Cloud-Native IoT Monitoring & Automation Platform"
+    );
+    expect(project.organization).toBe("Charter Communications");
+    expect(project.roleLabel).toBe("Senior Software Engineer");
+    expect(project.category).toBe("professional");
+    expect(project.abstractVisual).toBe("iot");
+    expect(project.seoDescription).toMatch(/Vue\.js/);
+    expect(project.seoDescription).toMatch(/Node-RED/);
+    expect(project.seoDescription).toMatch(/AWS Lambda/);
+    expect(getAllProjectSlugs()).toContain(slug);
+  });
+
+  it("uses the confirmed summary and contribution areas", () => {
+    const project = getProjectBySlug(slug)!;
+    expect(project.description).toMatch(/R&D IoT platform/);
+    expect(project.description).toMatch(/device telemetry/);
+    expect(project.description).toMatch(/environmental data/);
+    expect(project.description).toMatch(/robotics-related integrations/);
+
+    const text = projectText(slug);
+    expect(text).toMatch(/Vue\.js dashboards/);
+    expect(text).toMatch(/Node-RED/);
+    expect(text).toMatch(/AWS Lambda/);
+    expect(text).toMatch(/infrastructure-as-code/i);
+    expect(text).toMatch(/R&D/);
+  });
+
+  it("lists only confirmed technologies", () => {
+    const project = getProjectBySlug(slug)!;
+    expect(project.tags).toEqual([
+      "Vue.js",
+      "JavaScript",
+      "Node.js",
+      "Node-RED",
+      "AWS Lambda",
+      "REST APIs",
+      "Infrastructure as Code",
+      "IoT Integrations",
+    ]);
+  });
+
+  it("excludes unsupported AWS services and stack claims", () => {
+    const text = projectText(slug);
+    expect(text).not.toMatch(/TypeScript/);
+    expect(text).not.toMatch(/AWS IoT Core/);
+    expect(text).not.toMatch(/\bMQTT\b/);
+    expect(text).not.toMatch(/DynamoDB/);
+    expect(text).not.toMatch(/API Gateway/);
+    expect(text).not.toMatch(/\bS3\b/);
+    expect(text).not.toMatch(/CloudWatch/);
+    expect(text).not.toMatch(/\bSNS\b/);
+    expect(text).not.toMatch(/\bSQS\b/);
+    expect(text).not.toMatch(/CloudFormation/);
+    expect(text).not.toMatch(/Terraform/);
+    expect(text).not.toMatch(/Docker/);
+  });
+
+  it("avoids proprietary names, AQI claims, and unsupported metrics", () => {
+    const text = projectText(slug);
+    expect(text).not.toMatch(/Boston Dynamics/i);
+    expect(text).not.toMatch(/\bAQI\b/);
+    expect(text).not.toMatch(/screenshot\.png/i);
+    expect(text).not.toMatch(/%/);
+    expect(text).not.toMatch(/\d+\s*(devices|sensors|ms|uptime|latency)/i);
+    expect(getProjectBySlug(slug)!.mediaPlaceholders).toBeUndefined();
+  });
+
+  it("links from Charter experience and keeps accessible project metadata", () => {
+    const charter = experience.find(
+      (item) => item.company === "Charter Communications"
+    );
+    expect(charter?.relatedProjects?.map((p) => p.href)).toContain(
+      `/projects/${slug}`
+    );
+    expect(charter?.summary).toMatch(/R&D/);
+
+    const project = getProjectBySlug(slug)!;
+    expect(project.sections.some((s) => s.title === "Overview")).toBe(true);
+    expect(project.sections.some((s) => s.title === "My Contribution")).toBe(
+      true
+    );
+    expect(
+      project.sections.some((s) => s.title === "Technical Architecture")
+    ).toBe(true);
+  });
+});
+
+describe("SpiritHub composable eCommerce project", () => {
+  const slug = "composable-ecommerce-platform";
+
+  it("renders the SpiritHub project card and route metadata", () => {
+    const project = getProjectBySlug(slug)!;
+    expect(project.title).toBe("Composable eCommerce & Merchandising Platform");
+    expect(project.organization).toBe("SpiritHub");
+    expect(project.roleLabel).toBe("Full-Stack Developer");
+    expect(project.category).toBe("professional");
+    expect(project.abstractVisual).toBe("ecommerce");
+    expect(project.seoDescription).toMatch(/React/);
+    expect(project.seoDescription).toMatch(/GraphQL/);
+    expect(project.seoDescription).toMatch(/page-building/i);
+    expect(getAllProjectSlugs()).toContain(slug);
+  });
+
+  it("uses the confirmed summary, 0-to-1 feature, and contributions", () => {
+    const project = getProjectBySlug(slug)!;
+    expect(project.description).toMatch(/0-to-1 configurable page system/);
+    expect(project.description).toMatch(/GraphQL API/);
+    expect(project.description).toMatch(/internal operations dashboard/);
+
+    const text = projectText(slug);
+    expect(text).toMatch(/Handlebars/);
+    expect(text).toMatch(/Express\.js/);
+    expect(text).toMatch(/0-to-1 Feature/);
+    expect(text).toMatch(/configurable page-building system/);
+    expect(text).toMatch(/component registry/);
+    expect(text).toMatch(/Admin dashboard/);
+  });
+
+  it("lists only confirmed primary technologies", () => {
+    expect(getProjectBySlug(slug)!.tags).toEqual([
+      "React",
+      "TypeScript",
+      "Handlebars",
+      "Node.js",
+      "Express.js",
+      "GraphQL",
+      "AWS",
+    ]);
+  });
+
+  it("avoids invented AWS services, metrics, and confidential commerce details", () => {
+    const text = projectText(slug);
+    expect(text).not.toMatch(
+      /DynamoDB|API Gateway|CloudFormation|Terraform|Lambda|S3|CloudWatch/i
+    );
+    expect(text).not.toMatch(/Stripe|PayPal|Braintree/i);
+    expect(text).not.toMatch(/%/);
+    expect(text).not.toMatch(/\d+\s*(orders|users|customers|revenue|conversion)/i);
+    expect(text).not.toMatch(/screenshot\.png/i);
+    expect(text).not.toMatch(/schema\.[a-z]|password|api[_-]?key|secret/i);
+    expect(getProjectBySlug(slug)!.mediaPlaceholders).toBeUndefined();
+  });
+
+  it("includes qualitative outcomes and links from Spirit Hub experience", () => {
+    const text = projectText(slug);
+    expect(text).toMatch(/Reduced engineering dependency/);
+    expect(text).toMatch(/faster merchandising/);
+    expect(text).toMatch(/Standardized storefront composition/);
+
+    const spirit = experience.find((item) => item.company === "Spirit Hub");
+    expect(spirit?.relatedProjects?.map((p) => p.href)).toContain(
+      `/projects/${slug}`
+    );
+    expect(spirit?.summary).toMatch(/configurable page system/);
+  });
+});

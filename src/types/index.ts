@@ -16,7 +16,9 @@ export type AbstractVisual =
   | "mobile"
   | "etl"
   | "api"
-  | "cms";
+  | "cms"
+  | "iot"
+  | "ecommerce";
 
 export interface ProjectSection {
   title: string;

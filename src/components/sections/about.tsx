@@ -19,9 +19,9 @@ export function About() {
           Native mobile application, Sanity content infrastructure, NestJS
           serverless REST integrations, and Python ETL pipelines — with a focus on
           release reliability, access control, and system maintainability.
-          Previously, I built e-commerce systems at Spirit Hub, enterprise web
-          applications at Charter Communications, and learning platforms at
-          American Technical Publishers.
+          Previously, I built e-commerce systems at Spirit Hub, contributed to
+          R&D IoT and enterprise web platforms at Charter Communications, and
+          built learning platforms at American Technical Publishers.
         </p>
         <p>
           I provide technical leadership for small engineering teams: scoping

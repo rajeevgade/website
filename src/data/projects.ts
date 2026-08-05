@@ -527,6 +527,177 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "cloud-native-iot-platform",
+    title: "Cloud-Native IoT Monitoring & Automation Platform",
+    subtitle: "Charter Communications | IoT / Full-Stack Engineering / Cloud Platform",
+    organization: "Charter Communications",
+    roleLabel: "Senior Software Engineer",
+    category: "professional",
+    categoryLabel: "IoT Engineering",
+    abstractVisual: "iot",
+    description:
+      "Contributed across the frontend, workflow automation layer, backend services, and cloud infrastructure for an R&D IoT platform that brought together device telemetry, environmental data, robotics-related integrations, and third-party APIs.",
+    seoDescription:
+      "Full-stack IoT engineering with Vue.js, Node-RED, AWS Lambda, infrastructure as code, device telemetry, and external platform integrations.",
+    tags: [
+      "Vue.js",
+      "JavaScript",
+      "Node.js",
+      "Node-RED",
+      "AWS Lambda",
+      "REST APIs",
+      "Infrastructure as Code",
+      "IoT Integrations",
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "An R&D IoT monitoring and automation platform that connected device telemetry, environmental data, robotics-related integrations, and third-party APIs into a shared operational experience. Work spanned Vue.js dashboards, Node-RED workflow automation, Node.js and AWS Lambda backend services, and infrastructure-as-code for repeatable cloud environments.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Built Vue.js dashboards for visualizing IoT telemetry, environmental indicators, device status, and integration data",
+          "Developed Node-RED flows to connect devices, external APIs, event sources, and downstream automation actions",
+          "Implemented backend services and AWS Lambda functions for data ingestion, transformation, orchestration, and API integration",
+          "Contributed to infrastructure-as-code and cloud deployment workflows for repeatable R&D environments",
+          "Integrated data from connected devices, environmental platforms, and external systems into a shared operational experience",
+          "Worked in a fast-moving R&D environment where new integrations and prototypes were continuously evaluated and incorporated",
+        ],
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content:
+          "The frontend presented normalized device and environmental data through Vue.js dashboards. Node-RED acted as an integration and workflow layer for connecting devices and third-party APIs, while AWS Lambda handled backend processing and cloud-side automation. Infrastructure was defined as code to support repeatable deployment of experimental and production-adjacent workloads.",
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Integrating inconsistent device and third-party API payloads",
+          "Presenting telemetry clearly in dashboards",
+          "Rapidly connecting new devices and services",
+          "Separating visual workflow logic from backend processing",
+          "Supporting experimentation without tightly coupling the platform",
+          "Maintaining repeatable cloud environments",
+        ],
+      },
+      {
+        title: "Reliability and Confidentiality",
+        content:
+          "R&D IoT platforms combine heterogeneous device feeds and external APIs, so public documentation stays intentionally general. This portfolio omits internal product names, device identifiers, proprietary integration details, confidential visuals, and unsupported scale or uptime claims.",
+      },
+      {
+        title: "Technologies",
+        content: [
+          "Vue.js, JavaScript, Node.js, REST APIs",
+          "Node-RED for workflow and device/API integrations",
+          "AWS Lambda for backend processing and cloud-side automation",
+          "Infrastructure as Code for repeatable R&D cloud environments",
+          "IoT integrations across devices, environmental platforms, and external systems",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "composable-ecommerce-platform",
+    title: "Composable eCommerce & Merchandising Platform",
+    subtitle:
+      "SpiritHub | Full-Stack Engineering / eCommerce / Platform Engineering",
+    organization: "SpiritHub",
+    roleLabel: "Full-Stack Developer",
+    category: "professional",
+    categoryLabel: "eCommerce Engineering",
+    abstractVisual: "ecommerce",
+    description:
+      "Built full-stack capabilities across a consumer eCommerce storefront, GraphQL API, and internal operations dashboard, including a 0-to-1 configurable page system that enabled teams to manage product, landing, and promotional pages without engineering support.",
+    seoDescription:
+      "Full-stack eCommerce engineering across React, TypeScript, Express, GraphQL, AWS, internal operations tooling, and a configurable page-building platform.",
+    tags: [
+      "React",
+      "TypeScript",
+      "Handlebars",
+      "Node.js",
+      "Express.js",
+      "GraphQL",
+      "AWS",
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "Full-stack work across a consumer eCommerce storefront, Express.js and GraphQL APIs, an internal admin dashboard, cloud services, and integrations. The storefront used React, TypeScript, and Handlebars. The admin dashboard supported products, orders, payments, merchandising, and other commerce operations. A major platform investment was a configurable page-management system designed and built from the ground up.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Developed customer-facing eCommerce experiences with React, TypeScript, Handlebars, and reusable storefront components",
+          "Built and maintained Express.js and GraphQL APIs supporting product catalog, orders, payments, customer accounts, and operational workflows",
+          "Contributed to an internal admin dashboard used to manage products, orders, payments, merchandising, and other commerce operations",
+          "Designed and built a configurable page-management system from the ground up, enabling internal teams to compose product, landing, and promotional pages",
+          "Created reusable page sections and configuration contracts that separated merchandising content from frontend deployments",
+          "Worked across frontend, backend, cloud infrastructure, integrations, analytics, and production support",
+        ],
+      },
+      {
+        title: "0-to-1 Feature",
+        content:
+          "One of the key platform investments was a configurable page-building system. Internal users could select reusable page sections, configure content and product data, control ordering and visibility, preview changes, and publish experiences without requiring a custom engineering release for every page update.",
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content: [
+          "Admin dashboard → structured page configuration",
+          "→ API validation and persistence",
+          "→ GraphQL delivery",
+          "→ React storefront component registry",
+          "Each section type maps to a reusable React component; page definitions are ordered structured data",
+          "The admin dashboard controls content and presentation options; the backend validates supported section types and fields",
+          "The storefront renders configurations dynamically, and new section types can be introduced without redesigning the entire page system",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Creating a flexible but manageable page schema",
+          "Validating configurations before publication",
+          "Maintaining compatibility as new section types were added",
+          "Keeping storefront rendering consistent",
+          "Coordinating changes across dashboard, API, and storefront",
+          "Reducing tight coupling between business content and application deployments",
+          "Supporting complex commerce operations across products, orders, and payments",
+        ],
+      },
+      {
+        title: "Engineering Outcomes",
+        content: [
+          "Reduced engineering dependency for routine page creation",
+          "Enabled faster merchandising and promotional updates",
+          "Standardized storefront composition",
+          "Improved reuse across product and landing pages",
+          "Gave internal teams more control over eCommerce content",
+          "Created a foundation for future configurable experiences",
+        ],
+      },
+      {
+        title: "Reliability and Confidentiality",
+        content:
+          "Commerce platforms handle products, orders, and payments, so this portfolio stays intentionally general. It omits customer data, order details, payment information, internal URLs, proprietary schemas, credentials, confidential visuals, and unsupported conversion or revenue metrics.",
+      },
+      {
+        title: "Technologies",
+        content: [
+          "React, TypeScript, Handlebars for customer-facing storefront experiences",
+          "Node.js, Express.js, and GraphQL for APIs and operational workflows",
+          "AWS for cloud services supporting the platform",
+          "Internal admin dashboard for products, orders, payments, and merchandising",
+        ],
+      },
+    ],
+  },
+  {
     slug: "recipepilot-ai",
     title: "RecipePilot AI",
     subtitle: "Full-Stack AI Cooking Assistant",

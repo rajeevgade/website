@@ -45,11 +45,17 @@ export const experience: ExperienceItem[] = [
     location: "Centennial, Colorado",
     period: "Aug 2021 – Mar 2022",
     summary:
-      "Full-stack work on enterprise web applications — UIs, backend components, identity integrations, and release workflows.",
+      "Full-stack R&D and enterprise engineering — IoT monitoring platforms, Vue dashboards, Node-RED workflows, backend services, and cloud deployment workflows.",
     highlights: [
-      "Built Vue and React interfaces and Node.js backend components integrated with third-party APIs",
-      "Implemented authentication flows using OIDC, SAML, and OAuth in production systems",
-      "Improved application performance, reliability, and deployment workflows with QA and operations",
+      "Contributed across frontend, workflow automation, backend services, and infrastructure for an R&D IoT platform",
+      "Built Vue.js dashboards and Node-RED flows connecting device telemetry, environmental data, and third-party APIs",
+      "Implemented Node.js and AWS Lambda services plus infrastructure-as-code for repeatable R&D environments",
+    ],
+    relatedProjects: [
+      {
+        label: "Cloud-Native IoT Monitoring & Automation Platform",
+        href: "/projects/cloud-native-iot-platform",
+      },
     ],
   },
   {
@@ -58,11 +64,17 @@ export const experience: ExperienceItem[] = [
     location: "Chicago, Illinois",
     period: "Sep 2020 – Jul 2021",
     summary:
-      "End-to-end ownership on business and customer-facing e-commerce applications across the full stack.",
+      "End-to-end ownership on a consumer eCommerce storefront, GraphQL APIs, internal operations dashboard, and a 0-to-1 configurable page system.",
     highlights: [
-      "Built React SPAs, REST APIs, database schemas, job queues, and third-party integrations",
-      "Implemented video-on-demand infrastructure on AWS with Node.js",
-      "Supported deployments, monitoring, testing, and code reviews across the platform",
+      "Built customer-facing eCommerce experiences with React, TypeScript, and Handlebars",
+      "Maintained Express.js and GraphQL APIs for catalog, orders, payments, and operations",
+      "Designed and shipped a configurable page-management system for product, landing, and promotional pages",
+    ],
+    relatedProjects: [
+      {
+        label: "Composable eCommerce & Merchandising Platform",
+        href: "/projects/composable-ecommerce-platform",
+      },
     ],
   },
   {
