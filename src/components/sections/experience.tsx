@@ -1,4 +1,5 @@
 import { Download } from "lucide-react";
+import Link from "next/link";
 import { experience } from "@/data/experience";
 import { siteConfig } from "@/data/site";
 import { Section } from "@/components/ui/section";
@@ -79,10 +80,7 @@ export function Experience() {
                 </p>
 
                 <ul
-                  className={cn(
-                    "mt-3 space-y-1.5",
-                    item.compact && "mt-2"
-                  )}
+                  className={cn("mt-3 space-y-1.5", item.compact && "mt-2")}
                 >
                   {item.highlights.map((highlight) => (
                     <li
@@ -99,6 +97,26 @@ export function Experience() {
                     </li>
                   ))}
                 </ul>
+
+                {item.relatedProjects && item.relatedProjects.length > 0 && (
+                  <div className="mt-4">
+                    <p className="mb-2 text-xs font-medium text-muted-foreground">
+                      Related projects
+                    </p>
+                    <ul className="flex flex-col gap-1.5 sm:flex-row sm:flex-wrap sm:gap-x-4 sm:gap-y-1">
+                      {item.relatedProjects.map((project) => (
+                        <li key={project.href}>
+                          <Link
+                            href={project.href}
+                            className="text-sm text-foreground underline-offset-4 hover:underline"
+                          >
+                            {project.label}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </article>
             </li>
           ))}

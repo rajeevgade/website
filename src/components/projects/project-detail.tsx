@@ -299,6 +299,26 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
               {renderSectionBody(section, project)}
             </section>
           ))}
+
+          {project.relatedProjects && project.relatedProjects.length > 0 && (
+            <section className="border-t border-border pt-10">
+              <h2 className="mb-3 text-base font-medium text-foreground">
+                Related Projects
+              </h2>
+              <ul className="space-y-2">
+                {project.relatedProjects.map((related) => (
+                  <li key={related.href}>
+                    <Link
+                      href={related.href}
+                      className="text-[15px] text-foreground underline-offset-4 hover:underline"
+                    >
+                      {related.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
         </div>
       </Container>
     </article>

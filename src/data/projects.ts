@@ -35,71 +35,92 @@ export const whatIDoCards: WhatIDoCard[] = [
 
 export const projects: Project[] = [
   {
-    slug: "professional-healthcare-platform-work",
-    title: "Internal Healthcare Platform",
-    subtitle: "Swing Therapeutics | Internal Web & Operations Tooling",
+    slug: "internal-healthcare-operations-platform",
+    title: "Internal Healthcare Operations Platform",
+    subtitle: "Swing Therapeutics | Internal Tools / Healthcare Operations",
     organization: "Swing Therapeutics",
-    roleLabel: "Lead Software Engineer",
+    roleLabel: "Lead Software Engineer / Lead Hands-on Engineer",
     category: "professional",
-    categoryLabel: "Professional Work",
+    categoryLabel: "Internal Tools",
     abstractVisual: "internal",
     description:
-      "Internal web application and operations tooling for clinician and operations workflows — React and TypeScript surfaces, API integration, and platform ownership focused on reliability and maintainability.",
+      "Led hands-on development of a React, Next.js, and TypeScript internal healthcare operations platform supporting staff workflows, documentation, messaging, reporting, and visual workflow automation behind SSO and role-based access.",
     seoDescription:
-      "Internal healthcare web platform and operations tooling with React, TypeScript, and production release practices.",
-    tags: ["React", "TypeScript", "Next.js", "APIs", "Internal Tools", "CI/CD"],
+      "React, Next.js, TypeScript, Firebase, RBAC, reporting, and React Flow automation for an internal healthcare operations platform.",
+    tags: [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "Vite",
+      "Firebase",
+      "React Flow",
+      "TanStack Query",
+      "Tailwind CSS",
+    ],
     sections: [
       {
         title: "Overview",
         content:
-          "At Swing Therapeutics, I contributed to an internal healthcare web platform used by clinicians and operations teams. This work focused on internal tooling, workflow reliability, and maintainable product surfaces — distinct from the mobile app, data pipeline, and serverless integration platforms covered in separate case studies.",
+          "Modern React and Next.js web application engineering for an internal healthcare operations platform. The staff-facing application supported clinical and operations workflows spanning documentation, messaging, reporting, and visual workflow automation behind Google SSO and role-based access. Firestore backed console data directly, while healthcare-adjacent systems were reached through a separate API platform. The stack also included Vite for related frontend tooling. This case study is NDA-safe and omits private workflows, screenshots, and internal identifiers.",
       },
       {
         title: "My Contribution",
         content: [
-          "Helped develop React and TypeScript web surfaces for internal clinician and operations workflows",
-          "Worked on API integration, loading and error states, and maintainable component patterns",
-          "Contributed to release reliability, code review, and engineering standards for internal tooling",
-          "Collaborated with product, QA, support, and internal stakeholders on delivery priorities",
+          "Built and maintained complex React and Next.js web experiences for internal clinical and operations teams, including permission-aware workflows, reporting, messaging, and automation tooling",
+          "Implemented Google SSO, allowlisted staff access, route-level authorization, and fine-grained RBAC",
+          "Built a React Flow–based visual workflow builder that publishes graph definitions to an external execution platform",
+          "Delivered reporting and export tooling with calculated fields, table filtering, and spreadsheet output",
+          "Integrated external healthcare operations, messaging, support, and care-pathway systems through a centralized API client",
+          "Supported multi-environment and multi-brand deployments through Firebase Hosting and configuration-driven navigation",
         ],
       },
       {
         title: "Technical Architecture",
         variant: "architecture",
         content: [
-          "Internal web application (React / TypeScript)",
-          "→ API integration layer",
-          "→ Backend services and operational data",
-          "→ Release and review workflows",
+          "Staff authenticate with Google via Firebase Auth",
+          "→ Allowlist, workspace access checks, and RBAC",
+          "→ Permission-aware navigation into operational modules",
+          "→ Firestore for console application data",
+          "→ TanStack Query for server-state and reporting data",
+          "→ Centralized API client to healthcare-adjacent systems",
+          "→ React Flow builder publishes graphs to an external execution platform",
+          "→ Reporting and spreadsheet exports",
+          "→ Firebase Hosting for multi-environment deployments",
         ],
       },
       {
         title: "Engineering Challenges",
         content: [
-          "Building clear internal workflows without over-coupling UI to backend shape",
-          "Keeping loading, error, and empty states predictable for daily operational use",
-          "Balancing delivery speed with maintainability across a shared codebase",
+          "Large internal SPA surface with permission-aware navigation",
+          "React Flow graph transformation and safe publication to an external execution system",
+          "Multiple healthcare-adjacent integrations behind one API client layer",
+          "Workspace and multi-brand configuration without fragmenting the codebase",
+          "Reporting and export complexity with limited automated coverage",
         ],
       },
       {
         title: "Reliability, Privacy, and Security Considerations",
         content:
-          "Internal healthcare tooling requires careful handling of access, clear operational states, and conservative public documentation. Details that could expose private workflows, identifiers, or clinical content are omitted from this portfolio.",
+          "Staff tooling required SSO, allowlisting, and RBAC before exposing operational modules. Secrets and environment configuration stayed outside the client bundle. This portfolio omits private workflows, screenshots, patient data, and internal resource names.",
       },
       {
         title: "Engineering Outcomes",
         content: [
-          "Supported reliable internal tooling used in day-to-day operations",
-          "Improved consistency of frontend patterns for loading and error handling",
-          "Strengthened collaboration across product, QA, and support on release readiness",
+          "Centralized multiple internal workflows into one staff platform",
+          "Improved consistency of permission-aware access",
+          "Enabled visual configuration of internal automations",
+          "Supported repeatable multi-environment deployments",
+          "Gave operations teams consolidated reporting and export tools",
         ],
       },
       {
         title: "Technologies",
         content: [
-          "React and TypeScript for internal web surfaces",
-          "API integration and production release practices",
-          "CI/CD and code-review workflows for maintainable delivery",
+          "React, Next.js, TypeScript, Vite, React Router, Tailwind CSS, TanStack Query, TanStack Table",
+          "Firebase Auth, Firestore, Firebase Hosting",
+          "React Flow, Radix UI, React Aria, React Hook Form, Zod, SheetJS, TipTap, Vitest",
+          "Integrations: Google Identity, external healthcare operations API, EHR-adjacent integration, Iterable, Awell, Zendesk, Slack, Auth0 for consumer-user administration",
         ],
       },
     ],
@@ -114,9 +135,9 @@ export const projects: Project[] = [
     categoryLabel: "Mobile Engineering",
     abstractVisual: "mobile",
     description:
-      "Contributed as a primary engineer and technical lead on a production React Native and Expo healthcare application with Firebase-backed data, multi-environment release automation, secure authentication, and flexible content delivery.",
+      "Contributed as a primary engineer and technical lead on a production React Native and Expo healthcare application with Firebase-backed data, secure authentication, configurable content delivery, and automated iOS and Android release workflows.",
     seoDescription:
-      "Cross-platform healthcare mobile engineering with React Native, Expo, Firebase, EAS, secure authentication, and multi-environment delivery.",
+      "Cross-platform healthcare mobile engineering with React Native, Expo, Firebase, secure authentication, and automated delivery.",
     tags: [
       "React Native",
       "Expo",
@@ -124,33 +145,34 @@ export const projects: Project[] = [
       "Firebase",
       "MobX State Tree",
       "EAS Build",
+      "GitHub Actions",
     ],
     sections: [
       {
         title: "Overview",
         content:
-          "A production React Native and Expo healthcare mobile application for iOS and Android. The app used Firebase-backed user data, secure authentication, feature-flagged delivery, multi-environment release pipelines, localization, and a flexible content-provider architecture. This case study stays NDA-safe and omits product-specific workflows, clinical content, and private identifiers.",
+          "A production React Native and Expo healthcare mobile application for iOS and Android. The client used Firebase-backed data, secure authentication, configurable content delivery, localization, feature-flagged delivery, and automated release pipelines. This page stays NDA-safe and omits product-specific therapy content, private user content, and screenshots.",
       },
       {
         title: "My Contribution",
         content: [
           "Contributed as a primary engineer and technical lead on a TypeScript React Native and Expo application shipped to iOS and Android",
-          "Helped build multi-brand, multi-locale, and multi-environment configuration using Expo, EAS Build, and automated release workflows",
-          "Worked on Firebase-backed authentication, user progress, notifications, storage, analytics, and crash reporting",
-          "Helped design a content-provider abstraction that supported Firestore and headless CMS content without tightly coupling the UI to one backend",
-          "Contributed to authentication migration, localization, feature flags, notifications, and automated testing with Jest, Maestro, and device-lab tooling",
+          "Helped build multi-brand, multi-locale, and multi-environment configuration across Expo and EAS",
+          "Worked on Firebase-backed authentication, progress data, notifications, storage, analytics, and crash reporting",
+          "Helped design a content-provider abstraction supporting Firestore and headless CMS content behind a shared interface",
+          "Contributed to authentication migration, localization, feature flags, release automation, and automated mobile testing",
         ],
       },
       {
         title: "Technical Architecture",
         variant: "architecture",
         content: [
-          "Authentication stack and tab-based authenticated experience",
+          "Authentication and tab-based authenticated experience",
           "→ MobX State Tree for long-lived client state",
-          "→ Firebase for auth, progress, preferences, and application data",
+          "→ Firebase for auth, progress, preferences, storage, messaging, and crash reporting",
           "→ Content-provider abstraction (Firestore or headless CMS)",
           "→ Feature flags for controlled delivery",
-          "→ Expo / EAS for brand, locale, environment, builds, and submissions",
+          "→ Expo / EAS and GitHub Actions for multi-environment builds and submissions",
         ],
       },
       {
@@ -160,13 +182,13 @@ export const projects: Project[] = [
           "Firebase-heavy native integration through Expo config plugins",
           "Authentication and identity migration",
           "Firestore and CMS content abstraction without UI coupling",
-          "Cross-platform notification handling, localization, and release automation",
+          "Cross-platform notifications, localization, and release/testing automation",
         ],
       },
       {
         title: "Reliability, Privacy, and Security Considerations",
         content:
-          "Mobile healthcare clients require careful authentication, secure configuration, and conservative handling of user data. Secrets and environment configuration were managed outside the client binary. This portfolio does not include screenshots, clinical content, private schemas, or patient data.",
+          "Mobile healthcare clients require careful authentication, secure configuration, and conservative handling of user data. Secrets stayed outside the client binary. This portfolio does not include screenshots, clinical content, private schemas, or patient data.",
       },
       {
         title: "Engineering Outcomes",
@@ -180,10 +202,156 @@ export const projects: Project[] = [
       {
         title: "Technologies",
         content: [
-          "React Native, Expo, TypeScript, MobX State Tree, React Navigation",
-          "Firebase Auth, Firestore, Storage, Cloud Messaging, Crashlytics, Analytics",
-          "Axios, Flagsmith, Sanity CMS, Iterable, Mixpanel",
-          "Jest, Maestro, GitHub Actions, AWS Secrets Manager, i18n, EAS Build",
+          "React Native, Expo, TypeScript, MobX State Tree, React Navigation, EAS Build, GitHub Actions",
+          "Firebase Auth, Firestore, Storage, Cloud Messaging, Crashlytics",
+          "Axios, Flagsmith, Sanity CMS, Iterable, Mixpanel, i18n",
+          "Jest, Maestro, AWS Device Farm",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "structured-content-platform",
+    title: "Structured Content Platform & Publishing Pipeline",
+    subtitle: "Swing Therapeutics | CMS Engineering / Content Infrastructure",
+    organization: "Swing Therapeutics",
+    roleLabel: "Lead Software Engineer / Primary Contributor",
+    category: "professional",
+    categoryLabel: "CMS Engineering",
+    abstractVisual: "cms",
+    description:
+      "Designed and maintained a Sanity-based content platform and TypeScript publishing pipeline that enabled teams to author, validate, localize, migrate, and publish structured digital-health content into Firebase-backed mobile applications.",
+    seoDescription:
+      "Sanity Studio, TypeScript, GROQ, Firebase, bilingual content modeling, custom editorial tooling, and a safe CMS-to-mobile publishing pipeline.",
+    tags: [
+      "Sanity Studio",
+      "TypeScript",
+      "React",
+      "GROQ",
+      "Firebase",
+      "Zod",
+      "GitHub Actions",
+    ],
+    relatedProjects: [
+      {
+        label: "Healthcare Mobile Application",
+        href: "/projects/healthcare-mobile-application",
+      },
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "The platform provided a structured authoring environment for a digital-health mobile application. Editors managed hierarchical program content across development, QA, staging, and production workspaces using a shared Sanity Studio codebase. The content model supported English and Spanish, reusable content components, audio-enabled experiences, and custom editorial tooling. A separate TypeScript publishing pipeline extracted content from Sanity, transformed it into application-ready documents, migrated selected media assets, validated output, and published it into Firebase.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Architected and maintained a multi-workspace Sanity Studio v3 platform with a structured content hierarchy spanning 30+ document types",
+          "Implemented bilingual English and Spanish content modeling using document-level internationalization",
+          "Built custom Studio tooling for inline audio preview, translation assistance, content search and replacement, and audio-production workflows",
+          "Developed safe TypeScript migration utilities for cloning, deleting, searching, replacing, backing up, and synchronizing connected content trees",
+          "Designed a Sanity-to-Firebase publishing pipeline with pure transformation layers, Zod validation, deterministic identifiers, batched Firestore upserts, dry-run support, and media migration",
+          "Configured automated Sanity Studio deployment and isolated environment workflows using GitHub Actions and separate datasets",
+        ],
+      },
+      {
+        title: "Content Platform Architecture",
+        content: [
+          "One shared TypeScript Sanity Studio codebase across four managed workspaces: development, QA, staging, and production",
+          "Structured hierarchical documents for programs, playlists, sessions, lessons, activities, journals, and reusable input components",
+          "English and Spanish document-level localization with linked translation documents",
+          "Custom desk structure that keeps low-level input types out of top-level navigation",
+          "GROQ for content queries and relationship traversal",
+          "Sanity transactions for safe bulk operations",
+          "Sanity-hosted Studio deployment",
+        ],
+      },
+      {
+        title: "Custom Editorial Tooling",
+        content: [
+          "Audio tooling: inline preview, asset URL resolution, audio-production workflow integration, configurable voice metadata, and Portable Text-to-speech preparation",
+          "Translation assistance: admin-restricted helper for English and Spanish document workflows",
+          "Content operations: custom in-Studio find and replace, dry-run migration scripts, atomic deep clone, safe delete with reference checking and confirmation, plus dataset backup and synchronization",
+        ],
+      },
+      {
+        title: "Sanity-to-Firebase Publishing Pipeline",
+        variant: "architecture",
+        content: [
+          "Sanity CMS authoring and export",
+          "→ Resolve content relationships and references",
+          "→ Transform CMS documents into mobile application shapes",
+          "→ Normalize identifiers, timestamps, media paths, and rich text",
+          "→ Validate output with Zod",
+          "→ Migrate selected audio assets to Firebase Storage",
+          "→ Publish documents to Cloud Firestore with merge-based batched upserts",
+          "→ Operator dry runs and repeatable re-execution",
+        ],
+      },
+      {
+        title: "Publishing Pipeline Details",
+        content: [
+          "Primary supported approach: full snapshot synchronization from Sanity to Cloud Firestore and Firebase Storage",
+          "Partial incremental update scaffolding exists for selected content types; major structural changes require a full sync",
+          "Continuous hosted execution is not claimed by this portfolio — operators drive publishing with dry-run and re-run support",
+        ],
+      },
+      {
+        title: "Sync Reliability",
+        content: [
+          "Deterministic identifiers and stable ID mapping across cloned content",
+          "Batched Firestore writes kept below platform limits",
+          "Merge-based idempotent upserts and skip-existing media uploads",
+          "Pure transformation functions separated from I/O",
+          "Zod schema validation, dry-run modes, and offline snapshot processing",
+          "Vitest coverage for transformation behavior",
+          "Future improvements: deletion reconciliation, richer retry policies, CI for the syncer, and stronger observability",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Modeling a large interconnected content graph while keeping the editorial interface usable",
+          "Maintaining stable runtime identifiers when CMS content was cloned or reorganized",
+          "Transforming CMS-oriented schemas into application-specific Firestore documents",
+          "Supporting bilingual content and linked translation documents",
+          "Migrating and remapping media assets across storage systems while preventing schema and migration-script drift",
+        ],
+      },
+      {
+        title: "Reliability, Privacy, and Security Considerations",
+        content:
+          "Editorial and publishing systems for digital-health content require careful environment isolation, validation before publish, and conservative public documentation. This portfolio omits project IDs, dataset names, media identifiers, clinical content, and private screenshots.",
+      },
+      {
+        title: "Engineering Outcomes",
+        content: [
+          "Established a structured source of truth for application content",
+          "Reduced reliance on direct manual editing of runtime Firestore documents",
+          "Created repeatable publishing and migration workflows",
+          "Improved editorial safety through validation, dry runs, and atomic operations",
+          "Enabled isolated content work across multiple environments",
+          "Separated editorial authoring models from application runtime schemas",
+          "Supported consistent bilingual content management",
+        ],
+      },
+      {
+        title: "Relationship to Other Projects",
+        content: [
+          "This project owns content authoring and publishing infrastructure",
+          "The Healthcare Mobile Application consumes the published Firebase content and focuses on React Native, Expo, authentication, state, notifications, and release delivery",
+          "Distinct from the Healthcare Data & ETL Platform, which handles batch operational data, Python transforms, and a MySQL analytical warehouse across serverless and container runtimes",
+        ],
+      },
+      {
+        title: "Technologies",
+        content: [
+          "Sanity Studio v3, Sanity Client, GROQ, Portable Text, document internationalization, Sanity transactions",
+          "React, TypeScript, Node.js, Zod, Vitest, Express, Makefile / CLI tooling",
+          "Firebase Admin, Cloud Firestore, Firebase Storage",
+          "ElevenLabs for audio-production workflow integration",
+          "GitHub Actions for Studio deployment and isolated environment workflows",
         ],
       },
     ],
@@ -198,10 +366,18 @@ export const projects: Project[] = [
     categoryLabel: "Data Engineering",
     abstractVisual: "etl",
     description:
-      "Built and operated a Python-based batch ETL platform that transformed versioned JSON exports into structured MySQL staging and analytical warehouse datasets across AWS Lambda and ECS Fargate.",
+      "Built and operated a Python batch ETL platform that transformed versioned JSON exports into relational staging schemas and analytical MySQL warehouse datasets across AWS Lambda and ECS Fargate.",
     seoDescription:
       "Python and MySQL batch data platform using AWS Lambda, ECS Fargate, S3, Docker, and idempotent warehouse transformations.",
-    tags: ["Python", "MySQL", "AWS Lambda", "ECS Fargate", "Amazon S3", "Docker"],
+    tags: [
+      "Python",
+      "MySQL",
+      "AWS Lambda",
+      "ECS Fargate",
+      "Amazon S3",
+      "Docker",
+      "Serverless Framework",
+    ],
     sections: [
       {
         title: "Overview",
@@ -211,11 +387,11 @@ export const projects: Project[] = [
       {
         title: "My Contribution",
         content: [
-          "Operated and extended a two-stage ETL process that converted nested JSON exports into relational staging schemas and warehouse-ready datasets",
-          "Implemented and maintained idempotent loading patterns using upserts, duplicate guards, integrity filters, and transactional commit/rollback behavior",
-          "Hardened ingestion for malformed and inconsistent JSON while supporting schema evolution and versioned staging databases",
+          "Operated and extended a two-stage ETL pipeline that converted nested JSON exports into relational staging schemas and warehouse-ready datasets",
+          "Implemented idempotent loading through upserts, duplicate guards, parent-child integrity checks, and transactional commit/rollback",
+          "Hardened ingestion for malformed JSON and evolving source schemas",
           "Packaged the pipeline for both AWS Lambda and ECS Fargate using Serverless Framework, Docker, ECR, and S3",
-          "Extended warehouse transformation logic, backups, indexes, and support for an additional product-data track",
+          "Extended warehouse transforms, backups, indexes, staging retention, and support for an additional data track",
         ],
       },
       {
@@ -242,7 +418,7 @@ export const projects: Project[] = [
       {
         title: "Reliability, Privacy, and Security Considerations",
         content:
-          "Batch healthcare data pipelines require careful access control, durable logging, and conservative public documentation. This portfolio omits real schemas, bucket names, account identifiers, clinical field names, and throughput metrics.",
+          "Batch healthcare data pipelines require careful access control, durable logging, and conservative public documentation. This portfolio omits real schemas, object-storage paths, account identifiers, clinical field names, and throughput metrics.",
       },
       {
         title: "Engineering Outcomes",
@@ -256,7 +432,7 @@ export const projects: Project[] = [
       {
         title: "Technologies",
         content: [
-          "Python, Docker, boto3, PyMySQL, mysql-connector-python, python-dotenv",
+          "Python, Docker, boto3, PyMySQL, mysql-connector-python",
           "MySQL, Amazon RDS, Amazon S3, Amazon ECR",
           "AWS Lambda, ECS Fargate, Serverless Framework, CloudWatch Logs",
         ],
@@ -275,7 +451,7 @@ export const projects: Project[] = [
     description:
       "Built and evolved a NestJS serverless backend that connected healthcare and operational systems, exposed secure REST APIs, ran scheduled jobs, and executed configurable asynchronous workflows on AWS.",
     seoDescription:
-      "NestJS and TypeScript serverless healthcare integration platform using AWS Lambda, API Gateway, SQS, MySQL, Firestore, and managed cloud services.",
+      "NestJS and TypeScript REST backend using AWS Lambda, API Gateway, SQS, MySQL, Firestore, and managed cloud services.",
     tags: [
       "NestJS",
       "TypeScript",
@@ -289,17 +465,17 @@ export const projects: Project[] = [
       {
         title: "Overview",
         content:
-          "A serverless integration platform with scheduled jobs and asynchronous workflow execution. A modular NestJS application ran on AWS Lambda behind API Gateway, exposed REST APIs, and integrated identity, scheduling, messaging, payments, support, and clinical platforms. GraphQL was used as a typed outbound client to an external clinical system — the public application API remained REST.",
+          "A NestJS serverless integration platform with scheduled jobs and asynchronous workflow execution. The service exposed secure REST APIs on AWS Lambda behind API Gateway, coordinated identity, messaging, scheduling, payments, support, and clinical systems, and moved longer-running automation to SQS workers. GraphQL was used only as a typed outbound client to an external clinical platform — the application’s public API remained REST.",
       },
       {
         title: "My Contribution",
         content: [
           "Designed and extended a configurable workflow engine with Firestore-backed definitions, SQS workers, retries, cancellation, and execution tracking",
-          "Delivered guarded internal REST APIs over MySQL with filtering, pagination, caching, and operational reporting capabilities",
-          "Integrated identity, messaging, scheduling, payments, support, and analytics systems through modular NestJS services",
-          "Expanded typed GraphQL client operations against an external clinical platform while keeping the application’s public API REST-based",
-          "Operated multi-stage Serverless Framework deployments with SSM and Secrets-managed configuration and GitHub Actions CI/CD",
-          "Implemented scheduled Lambda jobs for data synchronization, reminders, operational processing, and health checks",
+          "Delivered guarded internal REST APIs over MySQL with filtering, pagination, caching, and reporting capabilities",
+          "Integrated identity, messaging, scheduling, payments, support, and analytics platforms through modular NestJS services",
+          "Expanded typed GraphQL client operations against an external clinical platform while keeping the application API REST-based",
+          "Supported multi-stage Serverless Framework deployments with SSM and Secrets-managed configuration and GitHub Actions",
+          "Implemented scheduled Lambda jobs for synchronization, reminders, processing, and operational health checks",
         ],
       },
       {
@@ -308,7 +484,7 @@ export const projects: Project[] = [
         content: [
           "API Gateway → NestJS on AWS Lambda (REST APIs)",
           "→ MySQL and Firestore persistence",
-          "→ S3 for files and exports; Valkey/Redis for selected cached reads",
+          "→ S3 for files and exports; ElastiCache Valkey for selected cached reads",
           "→ SQS worker Lambda for asynchronous workflows",
           "→ Scheduled Lambda jobs for sync and operational processing",
           "→ Outbound GraphQL client to an external clinical system",
@@ -318,22 +494,22 @@ export const projects: Project[] = [
       {
         title: "Engineering Challenges",
         content: [
-          "Integrating many external systems behind one backend",
-          "Separating synchronous API work from asynchronous workflows with retries, cancellation, and DLQ behavior",
+          "Separating synchronous REST work from asynchronous SQS workflows with retries, cancellation, and DLQ behavior",
           "Mixed Firestore and MySQL persistence with clear ownership boundaries",
           "Typed outbound GraphQL integration without changing the public REST contract",
           "Multi-stage deployment configuration, caching, and operational access controls",
+          "Keeping scheduled jobs and workflow execution observable without blocking API requests",
         ],
       },
       {
         title: "Reliability, Privacy, and Security Considerations",
         content:
-          "Integration backends in healthcare environments need careful secret management, controlled access, and clear separation between request/response APIs and longer-running jobs. This portfolio omits partner names, queue or bucket identifiers, VPC details, patient payloads, and unsupported scale or latency claims.",
+          "Integration backends need careful secret management, controlled access, and clear separation between request/response APIs and longer-running jobs. This portfolio omits partner names, queue or bucket identifiers, VPC details, patient payloads, and unsupported scale or latency claims.",
       },
       {
         title: "Engineering Outcomes",
         content: [
-          "Centralized integration logic across external healthcare and operational systems",
+          "Centralized backend integration logic for healthcare and operational systems",
           "Moved long-running automation out of synchronous API requests",
           "Improved operational visibility through tracked workflow executions and logs",
           "Supported repeatable multi-stage deployments",
@@ -343,7 +519,7 @@ export const projects: Project[] = [
         title: "Technologies",
         content: [
           "NestJS, TypeScript, REST, Serverless Framework, Jest, GitHub Actions",
-          "AWS Lambda, API Gateway, SQS, SNS, S3, ElastiCache Valkey/Redis, SES, CloudWatch, VPC",
+          "AWS Lambda, API Gateway, SQS, SNS, S3, ElastiCache Valkey, SES, CloudWatch, VPC",
           "MySQL, Prisma, TypeORM, Firebase/Firestore, Auth0, Flagsmith",
           "SSM Parameter Store, Secrets Manager, outbound GraphQL client",
         ],

@@ -14,10 +14,11 @@ export function About() {
           and cloud/serverless infrastructure.
         </p>
         <p>
-          At Swing Therapeutics (2022–2026), I led hands-on engineering across
-          production mobile applications, internal web platforms, backend APIs,
-          data workflows, and cloud/serverless infrastructure — with a focus on
-          release reliability, operational tooling, and system maintainability.
+          At Swing Therapeutics (Mar 2022 – July 1, 2026), I led hands-on
+          engineering across a React/Next.js internal operations platform, a React
+          Native mobile application, Sanity content infrastructure, NestJS
+          serverless REST integrations, and Python ETL pipelines — with a focus on
+          release reliability, access control, and system maintainability.
           Previously, I built e-commerce systems at Spirit Hub, enterprise web
           applications at Charter Communications, and learning platforms at
           American Technical Publishers.

@@ -5,12 +5,17 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/projects/swingodon-clinician-dashboard",
-        destination: "/projects/professional-healthcare-platform-work",
+        destination: "/projects/internal-healthcare-operations-platform",
         permanent: true,
       },
       {
         source: "/projects/serverless-infrastructure-iac",
-        destination: "/projects/professional-healthcare-platform-work",
+        destination: "/projects/serverless-healthcare-integration-platform",
+        permanent: true,
+      },
+      {
+        source: "/projects/professional-healthcare-platform-work",
+        destination: "/projects/internal-healthcare-operations-platform",
         permanent: true,
       },
       {

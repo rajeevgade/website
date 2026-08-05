@@ -15,7 +15,8 @@ export type AbstractVisual =
   | "internal"
   | "mobile"
   | "etl"
-  | "api";
+  | "api"
+  | "cms";
 
 export interface ProjectSection {
   title: string;
@@ -42,6 +43,7 @@ export interface Project {
   abstractVisual?: AbstractVisual;
   /** Placeholder labels only — no image files referenced until assets exist. */
   mediaPlaceholders?: { id: string; label: string; alt: string }[];
+  relatedProjects?: { label: string; href: string }[];
   sections: ProjectSection[];
 }
 
@@ -59,6 +61,8 @@ export interface ExperienceItem {
   highlights: string[];
   current?: boolean;
   compact?: boolean;
+  /** Related portfolio project links for employer grouping. */
+  relatedProjects?: { label: string; href: string }[];
 }
 
 export interface WhatIDoCard {

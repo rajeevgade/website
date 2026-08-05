@@ -6,6 +6,7 @@ const labels: Record<AbstractVisual, string> = {
   mobile: "Abstract diagram of a healthcare mobile application",
   etl: "Abstract diagram of a data and ETL pipeline",
   api: "Abstract diagram of a serverless integration platform",
+  cms: "Abstract diagram of a CMS-to-mobile publishing pipeline",
 };
 
 function Node({
@@ -116,15 +117,38 @@ function ApiVisual() {
 
 function InternalVisual() {
   return (
+    <div className="flex flex-col items-center gap-3" aria-hidden="true">
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Node>Staff dashboard</Node>
+        <Node>Permission shield</Node>
+      </div>
+      <Down />
+      <div className="flex flex-wrap items-center justify-center gap-2">
+        <Node>Workflow graph</Node>
+        <Arrow />
+        <Node>Report table</Node>
+      </div>
+    </div>
+  );
+}
+
+function CmsVisual() {
+  return (
     <div
       className="flex flex-wrap items-center justify-center gap-2"
       aria-hidden="true"
     >
-      <Node>Internal web app</Node>
+      <Node>CMS Authoring</Node>
       <Arrow />
-      <Node>APIs</Node>
+      <Node>Validation</Node>
       <Arrow />
-      <Node>Operations tooling</Node>
+      <Node>Content Transformation</Node>
+      <Arrow />
+      <Node>Media Migration</Node>
+      <Arrow />
+      <Node>Firestore Publishing</Node>
+      <Arrow />
+      <Node>Mobile Application</Node>
     </div>
   );
 }
@@ -148,6 +172,7 @@ export function ProjectAbstractVisual({
       {visual === "etl" && <EtlVisual />}
       {visual === "api" && <ApiVisual />}
       {visual === "internal" && <InternalVisual />}
+      {visual === "cms" && <CmsVisual />}
       <figcaption className="mt-4 text-center text-xs text-muted-foreground">
         Abstract architecture diagram — no product screenshots
       </figcaption>

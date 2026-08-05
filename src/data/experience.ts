@@ -5,15 +5,38 @@ export const experience: ExperienceItem[] = [
     title: "Lead Software Engineer",
     company: "Swing Therapeutics",
     location: "San Francisco, California",
-    period: "Mar 2022 – Jul 2026",
+    period: "Mar 2022 – July 1, 2026",
     current: false,
     summary:
-      "Hands-on technical leadership across production mobile apps, internal web platforms, backend APIs, cloud/serverless infrastructure, and data workflows.",
+      "Led hands-on engineering across mobile, content infrastructure, internal operations, backend integrations, cloud workflows, and data systems for a healthcare technology company.",
     highlights: [
-      "Led development of React Native mobile apps and React/TypeScript internal web platforms",
-      "Built and evolved NestJS serverless REST APIs, integrations, and asynchronous workflows on AWS",
-      "Operated Python ETL pipelines for warehouse loading across Lambda and ECS Fargate",
-      "Mentored engineers, reviewed code, coordinated with QA/support, and improved maintainability and delivery speed",
+      "Led hands-on development of a React, Next.js, and TypeScript internal operations platform with SSO, RBAC, reporting, and React Flow automation",
+      "Contributed as a primary engineer and technical lead on a React Native and Expo production mobile application",
+      "Designed and maintained a Sanity content platform and TypeScript Sanity-to-Firebase publishing pipeline",
+      "Built and evolved a NestJS serverless REST backend with SQS workflows, scheduled jobs, and external system integrations",
+      "Operated a Python ETL platform transforming versioned JSON exports into MySQL warehouse datasets on Lambda and ECS Fargate",
+    ],
+    relatedProjects: [
+      {
+        label: "Internal Healthcare Operations Platform",
+        href: "/projects/internal-healthcare-operations-platform",
+      },
+      {
+        label: "Healthcare Mobile Application",
+        href: "/projects/healthcare-mobile-application",
+      },
+      {
+        label: "Structured Content Platform & Publishing Pipeline",
+        href: "/projects/structured-content-platform",
+      },
+      {
+        label: "Healthcare Data & ETL Platform",
+        href: "/projects/healthcare-data-etl-platform",
+      },
+      {
+        label: "Serverless Healthcare Integration Platform",
+        href: "/projects/serverless-healthcare-integration-platform",
+      },
     ],
   },
   {
