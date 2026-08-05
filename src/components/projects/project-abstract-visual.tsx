@@ -9,6 +9,9 @@ const labels: Record<AbstractVisual, string> = {
   cms: "Abstract diagram of a CMS-to-mobile publishing pipeline",
   iot: "Abstract diagram of an IoT monitoring and automation platform",
   ecommerce: "Abstract diagram of a composable eCommerce page and merchandising platform",
+  lms: "Abstract diagram of a custom learning management platform",
+  lmsExtensions: "Abstract diagram of LMS extensions and SCORM learning activities",
+  viz3d: "Abstract diagram of an interactive 3D and 360 learning visualization platform",
 };
 
 function Node({
@@ -195,6 +198,61 @@ function EcommerceVisual() {
   );
 }
 
+function LmsVisual() {
+  return (
+    <div
+      className="flex flex-wrap items-center justify-center gap-2"
+      aria-hidden="true"
+    >
+      <Node>Learner portal</Node>
+      <Arrow />
+      <Node>Content and assessments</Node>
+      <Arrow />
+      <Node>Laravel/PHP services</Node>
+      <Arrow />
+      <Node>MySQL</Node>
+      <Arrow />
+      <Node>External LMS integrations</Node>
+    </div>
+  );
+}
+
+function LmsExtensionsVisual() {
+  return (
+    <div
+      className="flex flex-wrap items-center justify-center gap-2"
+      aria-hidden="true"
+    >
+      <Node>LMS environment</Node>
+      <Arrow />
+      <Node>SCORM package</Node>
+      <Arrow />
+      <Node>Interactive learning activity</Node>
+      <Arrow />
+      <Node>Completion and assessment results</Node>
+    </div>
+  );
+}
+
+function Viz3dVisual() {
+  return (
+    <div
+      className="flex flex-wrap items-center justify-center gap-2"
+      aria-hidden="true"
+    >
+      <Node>Admin asset management</Node>
+      <Arrow />
+      <Node>3D/360 viewer</Node>
+      <Arrow />
+      <Node>Model interaction</Node>
+      <Arrow />
+      <Node>SCORM package</Node>
+      <Arrow />
+      <Node>LMS</Node>
+    </div>
+  );
+}
+
 export function ProjectAbstractVisual({
   visual,
   className,
@@ -217,6 +275,9 @@ export function ProjectAbstractVisual({
       {visual === "cms" && <CmsVisual />}
       {visual === "iot" && <IotVisual />}
       {visual === "ecommerce" && <EcommerceVisual />}
+      {visual === "lms" && <LmsVisual />}
+      {visual === "lmsExtensions" && <LmsExtensionsVisual />}
+      {visual === "viz3d" && <Viz3dVisual />}
       <figcaption className="mt-4 text-center text-xs text-muted-foreground">
         Abstract architecture diagram — no product screenshots
       </figcaption>

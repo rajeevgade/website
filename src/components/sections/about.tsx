@@ -21,7 +21,8 @@ export function About() {
           release reliability, access control, and system maintainability.
           Previously, I built e-commerce systems at Spirit Hub, contributed to
           R&D IoT and enterprise web platforms at Charter Communications, and
-          built learning platforms at American Technical Publishers.
+          built custom learning platforms, LMS extensions, and interactive 3D
+          training tools at American Technical Publishers.
         </p>
         <p>
           I provide technical leadership for small engineering teams: scoping

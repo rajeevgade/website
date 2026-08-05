@@ -84,11 +84,25 @@ export const experience: ExperienceItem[] = [
     period: "Jun 2016 – Sep 2020",
     compact: true,
     summary:
-      "Learning platforms, desktop apps, 3D/360 product tools, and LMS integrations for educational publishing.",
+      "Developed custom learning platforms, Moodle extensions, SCORM-compatible learning applications, REST integrations, desktop tools, and interactive 3D training experiences.",
     highlights: [
-      "Built LMS and web applications with Laravel, Vue, React, Nuxt, PHP, and MySQL; developed Electron desktop apps",
-      "Created 3D model and 360° product libraries with Three.js; built Moodle/Blackboard plugins and SCORM tools",
-      "Modernized legacy systems via caching, stored procedures, and framework migrations; implemented SSO/OAuth APIs",
+      "Led full-stack development of a custom learning platform from legacy PHP/CodeIgniter through Laravel and Vue.js modernization",
+      "Built Moodle plugins, SCORM-compatible interactive learning applications, and content APIs for LMS delivery",
+      "Created interactive 3D and 360° visualization tools with administrative asset management and LMS packaging",
+    ],
+    relatedProjects: [
+      {
+        label: "Custom Learning Management & Content Platform",
+        href: "/projects/custom-learning-management-platform",
+      },
+      {
+        label: "LMS Extensions & Interactive Learning Applications",
+        href: "/projects/lms-extensions-interactive-learning",
+      },
+      {
+        label: "Interactive 3D & 360° Learning Visualization Platform",
+        href: "/projects/interactive-3d-learning-platform",
+      },
     ],
   },
   {

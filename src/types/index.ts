@@ -18,7 +18,10 @@ export type AbstractVisual =
   | "api"
   | "cms"
   | "iot"
-  | "ecommerce";
+  | "ecommerce"
+  | "lms"
+  | "lmsExtensions"
+  | "viz3d";
 
 export interface ProjectSection {
   title: string;

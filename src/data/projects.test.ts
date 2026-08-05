@@ -360,3 +360,108 @@ describe("SpiritHub composable eCommerce project", () => {
     expect(spirit?.summary).toMatch(/configurable page system/);
   });
 });
+
+describe("American Technical Publishers projects", () => {
+  const atpSlugs = [
+    "custom-learning-management-platform",
+    "lms-extensions-interactive-learning",
+    "interactive-3d-learning-platform",
+  ] as const;
+
+  it("includes three ATP project cards with distinct routes", () => {
+    expect(atpSlugs.map((slug) => getProjectBySlug(slug)?.title)).toEqual([
+      "Custom Learning Management & Content Platform",
+      "LMS Extensions & Interactive Learning Applications",
+      "Interactive 3D & 360° Learning Visualization Platform",
+    ]);
+    expect(getAllProjectSlugs()).toEqual(expect.arrayContaining([...atpSlugs]));
+    for (const slug of atpSlugs) {
+      const project = getProjectBySlug(slug)!;
+      expect(project.organization).toBe("American Technical Publishers");
+      expect(project.roleLabel).toBe("Full-Stack Developer");
+      expect(project.seoDescription).toBeTruthy();
+      expect(project.mediaPlaceholders).toBeUndefined();
+    }
+  });
+
+  it("keeps CodeIgniter and Laravel on the custom LMS project", () => {
+    const text = projectText("custom-learning-management-platform");
+    expect(text).toMatch(/CodeIgniter/);
+    expect(text).toMatch(/Laravel/);
+    expect(text).toMatch(/Vue\.js/);
+    expect(text).toMatch(/MySQL/);
+    expect(getProjectBySlug("custom-learning-management-platform")!.tags).toEqual(
+      expect.arrayContaining(["PHP", "Laravel", "CodeIgniter", "Vue.js", "MySQL"])
+    );
+  });
+
+  it("keeps Moodle and SCORM on LMS extensions without unsupported standards", () => {
+    const project = getProjectBySlug("lms-extensions-interactive-learning")!;
+    const text = JSON.stringify(project);
+    expect(text).toMatch(/Moodle/);
+    expect(text).toMatch(/SCORM/);
+    expect(text).not.toMatch(/SCORCH/i);
+    expect(text).not.toMatch(/SCORM 2004/);
+    expect(text).not.toMatch(/TypeScript/);
+    expect(text).not.toMatch(/Blackboard plugin/i);
+    expect(project.tags).not.toEqual(
+      expect.arrayContaining(["xAPI", "LTI", "AICC", "TypeScript"])
+    );
+    const technologies = project.sections.find((s) => s.title === "Technologies");
+    expect(JSON.stringify(technologies)).not.toMatch(/xAPI|LTI|AICC/i);
+  });
+
+  it("keeps Three.js and Vue.js on the visualization project", () => {
+    const project = getProjectBySlug("interactive-3d-learning-platform")!;
+    expect(project.tags).toEqual(
+      expect.arrayContaining(["Vue.js", "Three.js", "WebGL", "SCORM"])
+    );
+    const text = JSON.stringify(project);
+    expect(text).toMatch(/OBJ/);
+    expect(text).toMatch(/MTL/);
+    expect(text).toMatch(/360/);
+  });
+
+  it("includes Additional Work without promoting it as a standalone case study", () => {
+    const lms = getProjectBySlug("custom-learning-management-platform")!;
+    const additional = lms.sections.find((s) => s.title === "Additional Work");
+    expect(additional).toBeDefined();
+    expect(JSON.stringify(additional)).toMatch(/Electron/);
+    expect(JSON.stringify(additional)).toMatch(/Lumen/);
+    expect(JSON.stringify(additional)).toMatch(/Nuxt/);
+    expect(getProjectBySlug("electron-desktop-apps")).toBeUndefined();
+  });
+
+  it("omits unsupported metrics and SCORCH wording across ATP projects", () => {
+    const combined = atpSlugs.map(projectText).join("\n");
+    expect(combined).not.toMatch(/SCORCH/i);
+    expect(combined).not.toMatch(/%/);
+    expect(combined).not.toMatch(/\d+\s*(users|learners|students|revenue)/i);
+    expect(combined).not.toMatch(/screenshot\.png/i);
+    for (const slug of atpSlugs) {
+      const technologies = getProjectBySlug(slug)!.sections.find(
+        (s) => s.title === "Technologies"
+      );
+      expect(JSON.stringify(technologies)).not.toMatch(/xAPI|LTI|AICC/i);
+    }
+  });
+
+  it("groups the three featured projects under one ATP experience entry", () => {
+    const atp = experience.find(
+      (item) => item.company === "American Technical Publishers, Inc."
+    );
+    expect(atp?.summary).toMatch(/SCORM-compatible/);
+    expect(atp?.relatedProjects?.map((p) => p.href)).toEqual(
+      expect.arrayContaining([
+        "/projects/custom-learning-management-platform",
+        "/projects/lms-extensions-interactive-learning",
+        "/projects/interactive-3d-learning-platform",
+      ])
+    );
+    expect(
+      experience.filter((item) =>
+        item.company.includes("American Technical Publishers")
+      )
+    ).toHaveLength(1);
+  });
+});

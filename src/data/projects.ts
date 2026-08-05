@@ -698,6 +698,263 @@ export const projects: Project[] = [
     ],
   },
   {
+    slug: "custom-learning-management-platform",
+    title: "Custom Learning Management & Content Platform",
+    subtitle: "American Technical Publishers | Full-Stack Engineering / EdTech",
+    organization: "American Technical Publishers",
+    roleLabel: "Full-Stack Developer",
+    category: "professional",
+    categoryLabel: "EdTech",
+    abstractVisual: "lms",
+    description:
+      "Led full-stack development of a custom learning platform, completing and stabilizing a legacy PHP and CodeIgniter system before introducing Laravel and Vue.js to modernize the architecture and expand learner, instructor, and administrative capabilities.",
+    seoDescription:
+      "Full-stack EdTech engineering across PHP, CodeIgniter, Laravel, Vue.js, MySQL, REST APIs, and LMS integrations for a custom learning platform.",
+    tags: [
+      "PHP",
+      "Laravel",
+      "CodeIgniter",
+      "Vue.js",
+      "JavaScript",
+      "MySQL",
+      "REST APIs",
+    ],
+    relatedProjects: [
+      {
+        label: "LMS Extensions & Interactive Learning Applications",
+        href: "/projects/lms-extensions-interactive-learning",
+      },
+      {
+        label: "Interactive 3D & 360° Learning Visualization Platform",
+        href: "/projects/interactive-3d-learning-platform",
+      },
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "A custom learning management and content platform for technical education. Work began by completing and stabilizing an inherited PHP and CodeIgniter system, then introducing Laravel and Vue.js to modernize the architecture while expanding learner, instructor, content-management, assessment, and administrative capabilities.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Took ownership of a partially completed PHP and CodeIgniter learning management system and drove it through production readiness",
+          "Stabilized and optimized legacy workflows before introducing Laravel and Vue.js for newer platform capabilities",
+          "Built learner, instructor, content-management, assessment, and administrative functionality across the full stack",
+          "Designed REST APIs that delivered learning content through JSON and XML-based integrations",
+          "Integrated the custom platform with Moodle, Blackboard, and external learning systems",
+          "Worked across frontend development, backend services, database design, deployment, analytics, and production support",
+        ],
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content:
+          "The system evolved from a legacy PHP and CodeIgniter application into a more modular platform using Laravel for backend services and Vue.js for interactive interfaces. MySQL stored learning, user, assessment, and content data, while REST APIs exposed content and platform operations to external learning systems.",
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Completing an inherited and partially implemented legacy platform",
+          "Improving maintainability without disrupting existing users",
+          "Introducing Laravel and Vue.js incrementally",
+          "Supporting learner, instructor, and administrative workflows",
+          "Integrating with external LMS platforms",
+          "Maintaining content and data compatibility during modernization",
+        ],
+      },
+      {
+        title: "Additional Work",
+        content: [
+          "Cross-platform desktop applications using Electron, Node.js, Vue.js, Laravel, Bootstrap, and OAuth 2.0",
+          "Git-based automatic deployment utility using Lumen, Vue.js, and MySQL",
+          "Nuxt.js and Buefy personal/marketing site",
+          "Lightweight quiz and learning prototypes",
+          "Video upload and validation tooling",
+        ],
+      },
+      {
+        title: "Reliability and Confidentiality",
+        content:
+          "EdTech platforms handle learner and instructional content, so this portfolio stays intentionally general. It omits customer names, course content, proprietary textbook material, internal URLs, unsupported learning-outcome metrics, and confidential visuals.",
+      },
+      {
+        title: "Technologies",
+        content: [
+          "PHP, CodeIgniter, Laravel, Vue.js, JavaScript, MySQL, REST APIs",
+          "HTML5, CSS3, Bootstrap, Ajax, JSON, XML, Apache, Analytics",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "lms-extensions-interactive-learning",
+    title: "LMS Extensions & Interactive Learning Applications",
+    subtitle: "American Technical Publishers | EdTech / Platform Integrations",
+    organization: "American Technical Publishers",
+    roleLabel: "Full-Stack Developer",
+    category: "professional",
+    categoryLabel: "LMS Integrations",
+    abstractVisual: "lmsExtensions",
+    description:
+      "Built Moodle plugins, LMS integrations, and reusable SCORM-compatible learning applications that delivered interactive educational content across Moodle, Blackboard, and custom learning platforms.",
+    seoDescription:
+      "Moodle plugins, SCORM-compatible interactive learning applications, Vue.js activities, and REST content APIs for LMS delivery.",
+    tags: [
+      "Moodle",
+      "PHP",
+      "Vue.js",
+      "JavaScript",
+      "SCORM",
+      "REST APIs",
+      "MySQL",
+    ],
+    relatedProjects: [
+      {
+        label: "Custom Learning Management & Content Platform",
+        href: "/projects/custom-learning-management-platform",
+      },
+      {
+        label: "Interactive 3D & 360° Learning Visualization Platform",
+        href: "/projects/interactive-3d-learning-platform",
+      },
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "LMS extensions and interactive learning applications that delivered educational content through Moodle plugins, reusable SCORM-compatible packages, Vue.js learning activities, and content APIs. Work focused on administration tooling, learner portals, and packaging interactive modules for delivery across Moodle, Blackboard, and custom learning platforms.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Developed Moodle plugins for bulk course and lesson administration, quick editing, question-bank operations, and scheduled tasks",
+          "Built a custom learner portal using Moodle REST APIs",
+          "Created interactive HTML5 and JavaScript learning modules packaged for SCORM-compatible LMS delivery",
+          "Developed reusable Vue.js learning activities and assessment experiences for integration within LMS environments",
+          "Built content APIs supporting JSON, JSONP, and XML formats",
+          "Tested learning applications across Moodle, Blackboard, and custom LMS environments",
+        ],
+      },
+      {
+        title: "SCORM Packaging",
+        content:
+          "Interactive learning activities were built as standalone browser applications and packaged for SCORM-compatible delivery. The packages allowed LMS platforms to launch the content and exchange learner completion, status, or assessment information through the SCORM runtime.",
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content: [
+          "LMS environment → SCORM package → interactive learning activity → completion and assessment results",
+          "Moodle plugins and Moodle Web Services for administrative and learner workflows",
+          "Content APIs exposing JSON, JSONP, and XML for learning content delivery",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Building reusable learning activities that worked across multiple LMS environments",
+          "Packaging interactive browser applications for SCORM-compatible delivery",
+          "Supporting administrative operations through Moodle plugins and APIs",
+          "Keeping content formats flexible across JSON, JSONP, and XML consumers",
+        ],
+      },
+      {
+        title: "Reliability and Confidentiality",
+        content:
+          "This portfolio describes SCORM-compatible packaging at a general level without claiming a specific SCORM version, alternate learning-data standards, or formal certification against every LMS version. Course content, proprietary materials, and unsupported metrics are omitted.",
+      },
+      {
+        title: "Technologies",
+        content: [
+          "Moodle, PHP, Vue.js, JavaScript, SCORM, REST APIs, MySQL",
+          "HTML5, CSS3, XML, JSON, Ajax, Bootstrap, Moodle Web Services",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "interactive-3d-learning-platform",
+    title: "Interactive 3D & 360° Learning Visualization Platform",
+    subtitle: "American Technical Publishers | Interactive Learning / Web Graphics",
+    organization: "American Technical Publishers",
+    roleLabel: "Full-Stack Developer",
+    category: "professional",
+    categoryLabel: "Interactive Learning",
+    abstractVisual: "viz3d",
+    description:
+      "Built interactive 3D and 360-degree visualization tools with administrative asset management and LMS-compatible export capabilities for technical education and training.",
+    seoDescription:
+      "Interactive 3D and 360° learning visualization with Vue.js, Three.js, WebGL, PHP, MySQL, and SCORM-compatible packaging.",
+    tags: [
+      "Vue.js",
+      "Three.js",
+      "JavaScript",
+      "PHP",
+      "MySQL",
+      "WebGL",
+      "SCORM",
+    ],
+    relatedProjects: [
+      {
+        label: "Custom Learning Management & Content Platform",
+        href: "/projects/custom-learning-management-platform",
+      },
+      {
+        label: "LMS Extensions & Interactive Learning Applications",
+        href: "/projects/lms-extensions-interactive-learning",
+      },
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "Interactive 3D and 360-degree visualization tools for technical education and training. The platform combined browser-based model viewers, administrative asset management, and configuration output used in SCORM-compatible learning packages so learners could inspect technical products and components visually within LMS environments.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Built browser-based 3D viewers capable of rendering OBJ and MTL model assets",
+          "Developed administrative tools for managing categories, models, assets, and viewer configurations",
+          "Created reusable 360-degree product experiences using Vue.js",
+          "Generated configuration and XML output used in SCORM-compatible learning packages",
+          "Connected frontend visualization, backend asset management, database storage, and LMS packaging",
+          "Designed interactive experiences that allowed learners to inspect technical products and components visually",
+        ],
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content: [
+          "Admin asset management → 3D/360 viewer → model interaction → SCORM package → LMS",
+          "Vue.js and Three.js/WebGL for interactive visualization in the browser",
+          "PHP and MySQL for asset management, categories, and viewer configuration",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Rendering technical models reliably in the browser",
+          "Managing categories, assets, and viewer configurations administratively",
+          "Connecting visualization tooling to LMS-compatible packaging",
+          "Keeping 3D and 360 experiences reusable across training contexts",
+        ],
+      },
+      {
+        title: "Reliability and Confidentiality",
+        content:
+          "Visualization work is described without proprietary textbook models, customer names, internal branding, or confidential course assets. SCORM packaging is stated generally without claiming a specific SCORM version or unsupported learning standards.",
+      },
+      {
+        title: "Technologies",
+        content: [
+          "Vue.js, Three.js, JavaScript, WebGL, PHP, MySQL, SCORM",
+          "CodeIgniter, Bootstrap, Knockout.js, OBJ, MTL, XML, HTML5, CSS3",
+        ],
+      },
+    ],
+  },
+  {
     slug: "recipepilot-ai",
     title: "RecipePilot AI",
     subtitle: "Full-Stack AI Cooking Assistant",
