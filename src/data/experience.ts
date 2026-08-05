@@ -5,15 +5,15 @@ export const experience: ExperienceItem[] = [
     title: "Lead Software Engineer",
     company: "Swing Therapeutics",
     location: "San Francisco, California",
-    period: "Mar 2022 – Present",
-    current: true,
+    period: "Mar 2022 – Jul 2026",
+    current: false,
     summary:
-      "Technical leadership across production mobile apps, internal web platforms, backend APIs, cloud/serverless infrastructure, and operational tooling.",
+      "Hands-on technical leadership across production mobile apps, internal web platforms, backend APIs, cloud/serverless infrastructure, and data workflows.",
     highlights: [
-      "Lead development of React Native mobile apps and React/TypeScript internal web platforms",
-      "Own REST APIs and serverless services on AWS (Node.js, NestJS) with CI/CD and Infrastructure as Code",
-      "Modernized backend services and supported cloud-based data workflows",
-      "Mentor engineers, review code, coordinate with QA/support, and improve maintainability and delivery speed",
+      "Led development of React Native mobile apps and React/TypeScript internal web platforms",
+      "Built and evolved NestJS serverless REST APIs, integrations, and asynchronous workflows on AWS",
+      "Operated Python ETL pipelines for warehouse loading across Lambda and ECS Fargate",
+      "Mentored engineers, reviewed code, coordinated with QA/support, and improved maintainability and delivery speed",
     ],
   },
   {

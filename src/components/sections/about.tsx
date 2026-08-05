@@ -14,12 +14,13 @@ export function About() {
           and cloud/serverless infrastructure.
         </p>
         <p>
-          At Swing Therapeutics, I lead engineering across production mobile
-          applications, internal web platforms, backend APIs, and cloud/serverless
-          infrastructure — with a focus on release reliability, operational
-          tooling, and system maintainability. Previously, I built e-commerce
-          systems at Spirit Hub, enterprise web applications at Charter
-          Communications, and learning platforms at American Technical Publishers.
+          At Swing Therapeutics (2022–2026), I led hands-on engineering across
+          production mobile applications, internal web platforms, backend APIs,
+          data workflows, and cloud/serverless infrastructure — with a focus on
+          release reliability, operational tooling, and system maintainability.
+          Previously, I built e-commerce systems at Spirit Hub, enterprise web
+          applications at Charter Communications, and learning platforms at
+          American Technical Publishers.
         </p>
         <p>
           I provide technical leadership for small engineering teams: scoping

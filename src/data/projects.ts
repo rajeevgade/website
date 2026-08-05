@@ -36,74 +36,317 @@ export const whatIDoCards: WhatIDoCard[] = [
 export const projects: Project[] = [
   {
     slug: "professional-healthcare-platform-work",
-    title: "Professional Healthcare Platform Work",
-    subtitle: "Swing Therapeutics | Full-Stack, Mobile, Cloud, Internal Tools",
+    title: "Internal Healthcare Platform",
+    subtitle: "Swing Therapeutics | Internal Web & Operations Tooling",
+    organization: "Swing Therapeutics",
+    roleLabel: "Lead Software Engineer",
     category: "professional",
     categoryLabel: "Professional Work",
+    abstractVisual: "internal",
     description:
-      "Led engineering work across production mobile applications, internal web platforms, backend APIs, cloud/serverless services, and data workflows in a healthcare technology environment. Focused on improving developer experience, release reliability, operational tooling, and system maintainability while collaborating with product, QA, support, and internal stakeholders.",
+      "Internal web application and operations tooling for clinician and operations workflows — React and TypeScript surfaces, API integration, and platform ownership focused on reliability and maintainability.",
+    seoDescription:
+      "Internal healthcare web platform and operations tooling with React, TypeScript, and production release practices.",
+    tags: ["React", "TypeScript", "Next.js", "APIs", "Internal Tools", "CI/CD"],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "At Swing Therapeutics, I contributed to an internal healthcare web platform used by clinicians and operations teams. This work focused on internal tooling, workflow reliability, and maintainable product surfaces — distinct from the mobile app, data pipeline, and serverless integration platforms covered in separate case studies.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Helped develop React and TypeScript web surfaces for internal clinician and operations workflows",
+          "Worked on API integration, loading and error states, and maintainable component patterns",
+          "Contributed to release reliability, code review, and engineering standards for internal tooling",
+          "Collaborated with product, QA, support, and internal stakeholders on delivery priorities",
+        ],
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content: [
+          "Internal web application (React / TypeScript)",
+          "→ API integration layer",
+          "→ Backend services and operational data",
+          "→ Release and review workflows",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Building clear internal workflows without over-coupling UI to backend shape",
+          "Keeping loading, error, and empty states predictable for daily operational use",
+          "Balancing delivery speed with maintainability across a shared codebase",
+        ],
+      },
+      {
+        title: "Reliability, Privacy, and Security Considerations",
+        content:
+          "Internal healthcare tooling requires careful handling of access, clear operational states, and conservative public documentation. Details that could expose private workflows, identifiers, or clinical content are omitted from this portfolio.",
+      },
+      {
+        title: "Engineering Outcomes",
+        content: [
+          "Supported reliable internal tooling used in day-to-day operations",
+          "Improved consistency of frontend patterns for loading and error handling",
+          "Strengthened collaboration across product, QA, and support on release readiness",
+        ],
+      },
+      {
+        title: "Technologies",
+        content: [
+          "React and TypeScript for internal web surfaces",
+          "API integration and production release practices",
+          "CI/CD and code-review workflows for maintainable delivery",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "healthcare-mobile-application",
+    title: "Healthcare Mobile Application",
+    subtitle: "Swing Therapeutics | Mobile Engineering / Digital Health",
+    organization: "Swing Therapeutics",
+    roleLabel: "Lead Software Engineer / Primary Contributor",
+    category: "professional",
+    categoryLabel: "Mobile Engineering",
+    abstractVisual: "mobile",
+    description:
+      "Contributed as a primary engineer and technical lead on a production React Native and Expo healthcare application with Firebase-backed data, multi-environment release automation, secure authentication, and flexible content delivery.",
+    seoDescription:
+      "Cross-platform healthcare mobile engineering with React Native, Expo, Firebase, EAS, secure authentication, and multi-environment delivery.",
     tags: [
       "React Native",
-      "React",
+      "Expo",
       "TypeScript",
-      "Node.js",
-      "NestJS",
-      "AWS",
-      "Serverless",
-      "CI/CD",
-      "APIs",
-      "Internal Tools",
-      "Data Workflows",
+      "Firebase",
+      "MobX State Tree",
+      "EAS Build",
     ],
     sections: [
       {
         title: "Overview",
         content:
-          "At Swing Therapeutics, I led engineering work across a production healthcare technology platform — spanning mobile applications, internal web tools, backend services, and cloud infrastructure. This page stays high-level; detailed implementation stories are better suited for interviews.",
+          "A production React Native and Expo healthcare mobile application for iOS and Android. The app used Firebase-backed user data, secure authentication, feature-flagged delivery, multi-environment release pipelines, localization, and a flexible content-provider architecture. This case study stays NDA-safe and omits product-specific workflows, clinical content, and private identifiers.",
       },
       {
-        title: "Scope of Work",
+        title: "My Contribution",
         content: [
-          "Improved mobile development and release workflows for production applications",
-          "Built and maintained internal operational tools and web platforms",
-          "Modernized backend services and API layers supporting product features",
-          "Supported cloud-based data workflows and serverless infrastructure on AWS",
-          "Contributed to CI/CD pipelines, environment management, and deployment reliability",
+          "Contributed as a primary engineer and technical lead on a TypeScript React Native and Expo application shipped to iOS and Android",
+          "Helped build multi-brand, multi-locale, and multi-environment configuration using Expo, EAS Build, and automated release workflows",
+          "Worked on Firebase-backed authentication, user progress, notifications, storage, analytics, and crash reporting",
+          "Helped design a content-provider abstraction that supported Firestore and headless CMS content without tightly coupling the UI to one backend",
+          "Contributed to authentication migration, localization, feature flags, notifications, and automated testing with Jest, Maestro, and device-lab tooling",
         ],
       },
       {
-        title: "Technologies Used",
+        title: "Technical Architecture",
+        variant: "architecture",
         content: [
-          "React Native and React with TypeScript for mobile and web surfaces",
-          "Node.js and NestJS for backend APIs and service layers",
-          "AWS serverless services with Infrastructure as Code and CI/CD tooling",
-          "REST APIs, authentication integrations, and third-party service connections",
-          "Operational tooling for internal teams and engineering workflows",
+          "Authentication stack and tab-based authenticated experience",
+          "→ MobX State Tree for long-lived client state",
+          "→ Firebase for auth, progress, preferences, and application data",
+          "→ Content-provider abstraction (Firestore or headless CMS)",
+          "→ Feature flags for controlled delivery",
+          "→ Expo / EAS for brand, locale, environment, builds, and submissions",
         ],
       },
       {
-        title: "Engineering Focus Areas",
+        title: "Engineering Challenges",
         content: [
-          "Developer experience — tooling and workflows that help the team ship with confidence",
-          "Release reliability — consistent build, test, and deployment practices across environments",
-          "System maintainability — code structure, review standards, and patterns that scale with the team",
-          "Operational tooling — internal tools that reduce manual work and improve visibility",
-          "Delivery speed — improving how quickly the team can move from implementation to production safely",
+          "Multi-brand and multi-environment mobile releases",
+          "Firebase-heavy native integration through Expo config plugins",
+          "Authentication and identity migration",
+          "Firestore and CMS content abstraction without UI coupling",
+          "Cross-platform notification handling, localization, and release automation",
         ],
       },
       {
-        title: "Collaboration",
-        content: [
-          "Collaborated with product, QA, support, and internal stakeholders on priorities and delivery",
-          "Mentored engineers through code review, pairing, and technical guidance",
-          "Coordinated release planning and production issue response across engineering and support",
-          "Helped define engineering standards and architecture patterns adopted by the broader team",
-        ],
-      },
-      {
-        title: "What I Learned",
+        title: "Reliability, Privacy, and Security Considerations",
         content:
-          "Working in a regulated healthcare environment reinforced that reliability, maintainability, and clear communication matter as much as feature delivery. Leading across mobile, web, backend, and infrastructure taught me how to balance short-term delivery with long-term system health — and how much delivery speed improves when operational tooling and release workflows are treated as first-class engineering work.",
+          "Mobile healthcare clients require careful authentication, secure configuration, and conservative handling of user data. Secrets and environment configuration were managed outside the client binary. This portfolio does not include screenshots, clinical content, private schemas, or patient data.",
+      },
+      {
+        title: "Engineering Outcomes",
+        content: [
+          "Supported reliable cross-platform releases",
+          "Reduced coupling between content delivery and UI",
+          "Improved repeatability of multi-environment builds",
+          "Strengthened authentication, notifications, and localization workflows",
+        ],
+      },
+      {
+        title: "Technologies",
+        content: [
+          "React Native, Expo, TypeScript, MobX State Tree, React Navigation",
+          "Firebase Auth, Firestore, Storage, Cloud Messaging, Crashlytics, Analytics",
+          "Axios, Flagsmith, Sanity CMS, Iterable, Mixpanel",
+          "Jest, Maestro, GitHub Actions, AWS Secrets Manager, i18n, EAS Build",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "healthcare-data-etl-platform",
+    title: "Healthcare Data & ETL Platform",
+    subtitle: "Swing Therapeutics | Data Engineering / Cloud Infrastructure",
+    organization: "Swing Therapeutics",
+    roleLabel: "Lead Software Engineer / Primary Contributor",
+    category: "professional",
+    categoryLabel: "Data Engineering",
+    abstractVisual: "etl",
+    description:
+      "Built and operated a Python-based batch ETL platform that transformed versioned JSON exports into structured MySQL staging and analytical warehouse datasets across AWS Lambda and ECS Fargate.",
+    seoDescription:
+      "Python and MySQL batch data platform using AWS Lambda, ECS Fargate, S3, Docker, and idempotent warehouse transformations.",
+    tags: ["Python", "MySQL", "AWS Lambda", "ECS Fargate", "Amazon S3", "Docker"],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "A two-stage Python batch ETL platform that loads versioned JSON exports from object storage into relational staging schemas, then transforms the data into an analytical MySQL warehouse. The same core logic could run through local tooling, AWS Lambda, or an ECS Fargate container.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Operated and extended a two-stage ETL process that converted nested JSON exports into relational staging schemas and warehouse-ready datasets",
+          "Implemented and maintained idempotent loading patterns using upserts, duplicate guards, integrity filters, and transactional commit/rollback behavior",
+          "Hardened ingestion for malformed and inconsistent JSON while supporting schema evolution and versioned staging databases",
+          "Packaged the pipeline for both AWS Lambda and ECS Fargate using Serverless Framework, Docker, ECR, and S3",
+          "Extended warehouse transformation logic, backups, indexes, and support for an additional product-data track",
+        ],
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content: [
+          "Versioned JSON exports in object storage (S3)",
+          "→ Stage-one inspection and relational staging load",
+          "→ Ordered stage-two SQL transforms and upserts",
+          "→ Analytical MySQL warehouse with views and integrity filters",
+          "→ Runtime options: local CLI, AWS Lambda, or ECS Fargate",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Flattening nested JSON into relational schemas under schema drift",
+          "Idempotent warehouse loading with duplicate and orphan prevention",
+          "Long-running jobs that exceed Lambda-friendly execution patterns",
+          "Malformed source data and operational backups / staging retention",
+          "Deploying the same pipeline across Lambda and container runtimes",
+        ],
+      },
+      {
+        title: "Reliability, Privacy, and Security Considerations",
+        content:
+          "Batch healthcare data pipelines require careful access control, durable logging, and conservative public documentation. This portfolio omits real schemas, bucket names, account identifiers, clinical field names, and throughput metrics.",
+      },
+      {
+        title: "Engineering Outcomes",
+        content: [
+          "Improved repeatability and resilience of batch warehouse loads",
+          "Supported idempotent transformation of evolving JSON data",
+          "Enabled the same pipeline to run in serverless and container environments",
+          "Improved maintainability of staging and warehouse transformations",
+        ],
+      },
+      {
+        title: "Technologies",
+        content: [
+          "Python, Docker, boto3, PyMySQL, mysql-connector-python, python-dotenv",
+          "MySQL, Amazon RDS, Amazon S3, Amazon ECR",
+          "AWS Lambda, ECS Fargate, Serverless Framework, CloudWatch Logs",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "serverless-healthcare-integration-platform",
+    title: "Serverless Healthcare Integration Platform",
+    subtitle: "Swing Therapeutics | Backend Engineering / Cloud Architecture",
+    organization: "Swing Therapeutics",
+    roleLabel: "Lead Software Engineer / Primary Contributor",
+    category: "professional",
+    categoryLabel: "Backend Engineering",
+    abstractVisual: "api",
+    description:
+      "Built and evolved a NestJS serverless backend that connected healthcare and operational systems, exposed secure REST APIs, ran scheduled jobs, and executed configurable asynchronous workflows on AWS.",
+    seoDescription:
+      "NestJS and TypeScript serverless healthcare integration platform using AWS Lambda, API Gateway, SQS, MySQL, Firestore, and managed cloud services.",
+    tags: [
+      "NestJS",
+      "TypeScript",
+      "AWS Lambda",
+      "API Gateway",
+      "SQS",
+      "MySQL",
+      "Firebase",
+    ],
+    sections: [
+      {
+        title: "Overview",
+        content:
+          "A serverless integration platform with scheduled jobs and asynchronous workflow execution. A modular NestJS application ran on AWS Lambda behind API Gateway, exposed REST APIs, and integrated identity, scheduling, messaging, payments, support, and clinical platforms. GraphQL was used as a typed outbound client to an external clinical system — the public application API remained REST.",
+      },
+      {
+        title: "My Contribution",
+        content: [
+          "Designed and extended a configurable workflow engine with Firestore-backed definitions, SQS workers, retries, cancellation, and execution tracking",
+          "Delivered guarded internal REST APIs over MySQL with filtering, pagination, caching, and operational reporting capabilities",
+          "Integrated identity, messaging, scheduling, payments, support, and analytics systems through modular NestJS services",
+          "Expanded typed GraphQL client operations against an external clinical platform while keeping the application’s public API REST-based",
+          "Operated multi-stage Serverless Framework deployments with SSM and Secrets-managed configuration and GitHub Actions CI/CD",
+          "Implemented scheduled Lambda jobs for data synchronization, reminders, operational processing, and health checks",
+        ],
+      },
+      {
+        title: "Technical Architecture",
+        variant: "architecture",
+        content: [
+          "API Gateway → NestJS on AWS Lambda (REST APIs)",
+          "→ MySQL and Firestore persistence",
+          "→ S3 for files and exports; Valkey/Redis for selected cached reads",
+          "→ SQS worker Lambda for asynchronous workflows",
+          "→ Scheduled Lambda jobs for sync and operational processing",
+          "→ Outbound GraphQL client to an external clinical system",
+          "→ SSM / Secrets Manager config via Serverless Framework and GitHub Actions",
+        ],
+      },
+      {
+        title: "Engineering Challenges",
+        content: [
+          "Integrating many external systems behind one backend",
+          "Separating synchronous API work from asynchronous workflows with retries, cancellation, and DLQ behavior",
+          "Mixed Firestore and MySQL persistence with clear ownership boundaries",
+          "Typed outbound GraphQL integration without changing the public REST contract",
+          "Multi-stage deployment configuration, caching, and operational access controls",
+        ],
+      },
+      {
+        title: "Reliability, Privacy, and Security Considerations",
+        content:
+          "Integration backends in healthcare environments need careful secret management, controlled access, and clear separation between request/response APIs and longer-running jobs. This portfolio omits partner names, queue or bucket identifiers, VPC details, patient payloads, and unsupported scale or latency claims.",
+      },
+      {
+        title: "Engineering Outcomes",
+        content: [
+          "Centralized integration logic across external healthcare and operational systems",
+          "Moved long-running automation out of synchronous API requests",
+          "Improved operational visibility through tracked workflow executions and logs",
+          "Supported repeatable multi-stage deployments",
+        ],
+      },
+      {
+        title: "Technologies",
+        content: [
+          "NestJS, TypeScript, REST, Serverless Framework, Jest, GitHub Actions",
+          "AWS Lambda, API Gateway, SQS, SNS, S3, ElastiCache Valkey/Redis, SES, CloudWatch, VPC",
+          "MySQL, Prisma, TypeORM, Firebase/Firestore, Auth0, Flagsmith",
+          "SSM Parameter Store, Secrets Manager, outbound GraphQL client",
+        ],
       },
     ],
   },

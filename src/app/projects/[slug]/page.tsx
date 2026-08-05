@@ -5,6 +5,7 @@ import {
   getAllProjectSlugs,
   getProjectBySlug,
 } from "@/lib/projects";
+import { siteConfig } from "@/data/site";
 
 interface ProjectPageProps {
   params: Promise<{ slug: string }>;
@@ -24,12 +25,21 @@ export async function generateMetadata({
     return { title: "Project Not Found" };
   }
 
+  const description = project.seoDescription ?? project.description;
+  const title = project.title;
+  const canonical = `/projects/${project.slug}`;
+
   return {
-    title: project.title,
-    description: project.description,
+    title,
+    description,
+    alternates: {
+      canonical,
+    },
     openGraph: {
-      title: `${project.title} | Rajeev Gade`,
-      description: project.description,
+      title: `${title} | ${siteConfig.name}`,
+      description,
+      url: canonical,
+      type: "article",
     },
   };
 }

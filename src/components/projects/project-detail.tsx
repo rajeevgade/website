@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { SkillTags } from "@/components/ui/skill-tags";
 import { Badge } from "@/components/ui/badge";
 import { Container } from "@/components/ui/container";
+import { ProjectAbstractVisual } from "@/components/projects/project-abstract-visual";
 import { cn } from "@/lib/utils";
 
 interface ProjectDetailProps {
@@ -215,6 +216,13 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
           <h1 className="text-2xl text-foreground sm:text-3xl">
             {project.title}
           </h1>
+          {(project.organization || project.roleLabel) && (
+            <p className="mt-1 text-sm text-muted-foreground">
+              {[project.organization, project.roleLabel]
+                .filter(Boolean)
+                .join(" · ")}
+            </p>
+          )}
           {project.subtitle && (
             <p className="mt-1 text-sm text-muted-foreground">
               {project.subtitle}
@@ -265,7 +273,12 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
               )}
             </div>
           )}
-          {project.mediaPlaceholders?.[0] && (
+          {project.abstractVisual && (
+            <div className="mt-6">
+              <ProjectAbstractVisual visual={project.abstractVisual} />
+            </div>
+          )}
+          {!project.abstractVisual && project.mediaPlaceholders?.[0] && (
             <div className="mt-6">
               <MediaPlaceholders
                 placeholders={[project.mediaPlaceholders[0]]}

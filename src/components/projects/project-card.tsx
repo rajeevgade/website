@@ -27,8 +27,17 @@ export function ProjectCard({ project }: ProjectCardProps) {
         )}
       </div>
       <h3 className="text-base font-medium text-foreground">{project.title}</h3>
-      {project.subtitle && (
+      {project.organization && (
+        <p className="mt-1 text-sm text-muted-foreground">
+          {project.organization}
+          {project.roleLabel ? ` · ${project.roleLabel}` : ""}
+        </p>
+      )}
+      {!project.organization && project.subtitle && (
         <p className="mt-1 text-sm text-muted-foreground">{project.subtitle}</p>
+      )}
+      {project.organization && project.subtitle && (
+        <p className="mt-0.5 text-xs text-muted-foreground">{project.subtitle}</p>
       )}
       <p className="mt-2 line-clamp-3 flex-1 text-[15px] leading-6 text-muted-foreground">
         {project.description}
@@ -78,13 +87,13 @@ export function ProjectCard({ project }: ProjectCardProps) {
           render={
             <Link
               href={`/projects/${project.slug}`}
-              aria-label={`${project.title} case study`}
+              aria-label={`View project: ${project.title}`}
             />
           }
           variant="ghost"
           size="sm"
         >
-          Case Study
+          View Project
           <ArrowRight data-icon="inline-end" />
         </Button>
       </div>

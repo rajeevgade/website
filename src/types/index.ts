@@ -11,6 +11,12 @@ export type ProjectSectionVariant =
   | "metrics"
   | "media";
 
+export type AbstractVisual =
+  | "internal"
+  | "mobile"
+  | "etl"
+  | "api";
+
 export interface ProjectSection {
   title: string;
   content: string | string[];
@@ -22,13 +28,18 @@ export interface Project {
   slug: string;
   title: string;
   subtitle?: string;
+  organization?: string;
+  roleLabel?: string;
   category: ProjectCategory;
   categoryLabel: string;
   description: string;
+  /** Shorter SEO/OG description when the card summary should stay longer. */
+  seoDescription?: string;
   tags: string[];
   featured?: boolean;
   liveUrl?: string;
   githubUrl?: string;
+  abstractVisual?: AbstractVisual;
   /** Placeholder labels only — no image files referenced until assets exist. */
   mediaPlaceholders?: { id: string; label: string; alt: string }[];
   sections: ProjectSection[];
