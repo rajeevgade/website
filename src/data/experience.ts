@@ -5,7 +5,7 @@ export const experience: ExperienceItem[] = [
     title: "Lead Software Engineer",
     company: "Swing Therapeutics",
     location: "San Francisco, California",
-    period: "Mar 2022 – July 1, 2026",
+    period: "Mar 2022 – Current",
     current: false,
     summary:
       "Led hands-on engineering across mobile, content infrastructure, internal operations, backend integrations, cloud workflows, and data systems for a healthcare technology company.",
